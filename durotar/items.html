@@ -275,6 +275,18 @@ h2.sec::after{content:""; flex:1; height:1px; background:
 .node p{margin:0; font-size:12.6px; line-height:1.6; color:var(--ink1)}
 .node .nums{display:block; margin-top:5px; font-size:11.5px; color:var(--gold-deep);
   letter-spacing:.01em; line-height:1.55; padding-left:7px; border-left:1px solid var(--gold-line)}
+/* A614（用户 11-29）：悬停天赋节点弹出「升级后技能」——与头部技能悬停栏同款，
+   但左缘对齐节点，且 hover 时整节点抬到最前，避免下一层的卡片盖住提示。 */
+.node:hover{z-index:10}
+/* A616：锚在图标下沿（节点 padding 10 + 1px 边框 + 48px 图标＝59px），
+   不再贴整张卡的底边——卡片文字多时提示会离图标很远。 */
+.node .ttip{display:none; position:absolute; top:59px; left:11px; margin-top:4px;
+ width:280px; max-width:88vw; padding:10px 12px; z-index:60; text-align:left; cursor:default;
+ border:1px solid var(--line3); background:var(--paper-2);
+ box-shadow:0 10px 28px rgba(0,0,0,.45)}
+.node:hover .ttip,.node:focus-within .ttip{display:block}
+.ttip-h{display:block; margin-bottom:5px; padding-bottom:4px; font-size:11.5px;
+ font-weight:700; letter-spacing:.06em; color:var(--gold-deep); border-bottom:1px solid var(--line2)}
 
 /* 说明块 */
 .notes{display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:14px;
@@ -1016,7 +1028,7 @@ document.documentElement.setAttribute('data-theme',t)})();
   <p class="flavor" title="点击展开／收起">锤头只有拳头大，握柄缠着旧皮条，砸下去却格外实。</p>
  </div></article><article class="card" data-tier="普通" data-slot="主手"
  data-iid="rat3" data-prim="shop" data-kinds="shop"
- data-key="精钢战斧rat3自造斧刃磨得够了，砍柴砍人都一个响。商店出售第一幕：征服大地战争磨坊 +5点攻击力 +1点力量"
+ data-key="精钢战斧rat3自造斧刃磨得够利，砍柴砍人都一个响。商店出售第一幕：征服大地战争磨坊 +5点攻击力 +1点力量"
  style="--c:#6f6f68">
  <div class="iconwrap"><img src="data:image/webp;base64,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" alt="" loading="lazy"></div>
  <div class="body">
@@ -1024,7 +1036,7 @@ document.documentElement.setAttribute('data-theme',t)})();
   <p class="meta"><span>普通主手武器 · <b>600</b> 金 ·</span><span>需 0 级 · 强度 3.5</span></p>
   <div class="affix"><div class="line">+5点攻击力</div><div class="line">+1点力量</div></div>
   <div class="srcs"><div class="sitem"><span class="skind">商店出售</span><span class="sloc">第一幕：征服大地</span></div><div class="swho">战争磨坊</div></div>
-  <p class="flavor" title="点击展开／收起">斧刃磨得够了，砍柴砍人都一个响。</p>
+  <p class="flavor" title="点击展开／收起">斧刃磨得够利，砍柴砍人都一个响。</p>
  </div></article><article class="card" data-tier="普通" data-slot="主手"
  data-iid="rde1" data-prim="shop" data-kinds="shop"
  data-key="巨魔标枪rde1自造矛杆上刻着一圈圈旧痕，每道都记着一次掷出。商店出售第一幕：征服大地奥格瑞玛军械库 +5点攻击力 +1点敏捷"
@@ -1214,7 +1226,7 @@ document.documentElement.setAttribute('data-theme',t)})();
   <p class="flavor" title="点击展开／收起">一股草药味的粗布袋，装得下几把种子。</p>
  </div></article><article class="card" data-tier="普通" data-slot="饰品"
  data-iid="tmmt" data-prim="shop" data-kinds="shop"
- data-key="巨力图腾tmmt自造一截粗木桩，刻痕潦草，可立起来确实沉。商店出售第一幕：征服大地尼洛克的前哨站 狂潮湾特价饰品店 +3点力量 +1点护甲"
+ data-key="巨力图腾tmmt自造一截粗木桩，刻痕潦草，可立起来，确实沉。商店出售第一幕：征服大地尼洛克的前哨站 狂潮湾特价饰品店 +3点力量 +1点护甲"
  style="--c:#6f6f68">
  <div class="iconwrap"><img src="data:image/webp;base64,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" alt="" loading="lazy"></div>
  <div class="body">
@@ -1222,7 +1234,7 @@ document.documentElement.setAttribute('data-theme',t)})();
   <p class="meta"><span>普通饰品 · <b>500</b> 金 ·</span><span>需 0 级 · 强度 4.0</span></p>
   <div class="affix"><div class="line">+3点力量</div><div class="line">+1点护甲</div></div>
   <div class="srcs"><div class="sitem"><span class="skind">商店出售</span><span class="sloc">第一幕：征服大地</span></div><div class="swho">尼洛克的前哨站</div><div class="sitem"><span class="skind">商店出售</span><span class="sloc">第二幕 · 狂潮湾</span></div><div class="swho">特价饰品店</div></div>
-  <p class="flavor" title="点击展开／收起">一截粗木桩，刻痕潦草，可立起来确实沉。</p>
+  <p class="flavor" title="点击展开／收起">一截粗木桩，刻痕潦草，可立起来，确实沉。</p>
  </div></article><article class="card" data-tier="普通" data-slot="饰品"
  data-iid="vddl" data-prim="shop" data-kinds="shop"
  data-key="巫毒娃娃vddl自造扎满细针的布偶，谁也说不清它管不管用。商店出售第一幕：征服大地尼洛克的前哨站 狂潮湾特价饰品店 +3点智力 +2%技能增强"
@@ -2909,7 +2921,7 @@ document.documentElement.setAttribute('data-theme',t)})();
  </div></article></div>
 </section>
 <div class="seal">杜隆塔尔<br>兽王战役</div>
-<footer class="foot"><div class="foot-src"><span>图鉴更新于 2026-11-28 22:53</span></div><div class="qq">[QQ群]杜隆塔尔的建立 <b>838476146</b></div><nav class="foot-nav"><a href="index.html">← 专题首页</a><a href="#top">↑ 回到顶部</a></nav></footer><script>
+<footer class="foot"><div class="foot-src"><span>图鉴更新于 2026-12-01 13:00</span></div><div class="qq">[QQ群]杜隆塔尔的建立 <b>838476146</b></div><nav class="foot-nav"><a href="index.html">← 专题首页</a><a href="#top">↑ 回到顶部</a></nav></footer><script>
 const cards=[...document.querySelectorAll('.card')];
 /* 档位 / 槽位 / 来源：每行独立多选，行内 OR、行间 AND */
 const GROUPS=['tier','slot','kind'];
