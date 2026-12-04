@@ -296,8 +296,11 @@ h2.sec::after{content:""; flex:1; height:1px; background:
 .note b{color:var(--ink2); display:block; font-size:13.6px; margin-bottom:2px; letter-spacing:.05em}
 .note b .dir{vertical-align:-2px; margin-right:7px; letter-spacing:0; font-size:10.5px}
 
+/* 页尾在 DOM 里靠后：若与内容同为 .sheet > * 的 z-index:2，会盖住前面卡片里
+   position:absolute 的 .ttip（悬停栏）。降到 1，让内容层（及其 z-index:60 的
+   悬停栏）浮在页尾之上；A613 的 .tp-card:hover{z-index:10} 仍管卡片之间互盖。 */
 footer.foot{margin-top:46px; padding-top:20px; border-top:1px solid var(--line);
-  font-size:12px; color:var(--ink3); text-align:center; letter-spacing:.04em}
+  z-index:1; font-size:12px; color:var(--ink3); text-align:center; letter-spacing:.04em}
 footer.foot a{color:var(--link)}
 footer.foot code{background:none; padding:0; color:var(--link); word-break:normal}
 footer.foot .qq{margin:16px auto 0; display:block; width:fit-content; padding:7px 18px;
@@ -2921,7 +2924,7 @@ document.documentElement.setAttribute('data-theme',t)})();
  </div></article></div>
 </section>
 <div class="seal">杜隆塔尔<br>兽王战役</div>
-<footer class="foot"><div class="foot-src"><span>图鉴更新于 2026-12-04 08:16</span></div><div class="qq">[QQ群]杜隆塔尔的建立 <b>838476146</b></div><nav class="foot-nav"><a href="index.html">← 专题首页</a><a href="#top">↑ 回到顶部</a></nav></footer><script>
+<footer class="foot"><div class="foot-src"><span>图鉴更新于 2026-12-04 12:34</span></div><div class="qq">[QQ群]杜隆塔尔的建立 <b>838476146</b></div><nav class="foot-nav"><a href="index.html">← 专题首页</a><a href="#top">↑ 回到顶部</a></nav></footer><script>
 const cards=[...document.querySelectorAll('.card')];
 /* 档位 / 槽位 / 来源：每行独立多选，行内 OR、行间 AND */
 const GROUPS=['tier','slot','kind'];
