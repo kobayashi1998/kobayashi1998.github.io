@@ -214,58 +214,60 @@ h2.sec::after{content:""; flex:1; height:1px; background:
   linear-gradient(90deg,var(--line4),transparent)}
 
 /* 天赋：英雄 */
-.hero{margin:52px 0 0; padding:24px 24px 28px; position:relative;
+/* 一屏装下一位英雄 6 层：压紧层/节点间距与字号，去掉层间虚线、层标右侧虚线、
+   节点卡片边框；节点改用浅底分隔，不再画「格子之间的分割线」。 */
+.hero{margin:30px 0 0; padding:14px 20px 16px; position:relative;
   border:1px solid var(--line); background:var(--wash-1)}
-.hero::after{content:""; position:absolute; inset:6px; border:1px solid var(--line2);
+.hero::after{content:""; position:absolute; inset:4px; border:1px solid var(--line2);
   pointer-events:none}
-.herohead{display:flex; gap:20px; align-items:center; flex-wrap:wrap;
-  padding-bottom:18px; border-bottom:1px solid var(--line); margin-bottom:14px}
-.herohead img.face{width:90px; height:90px; border:2px solid var(--img-bd);
+.herohead{display:flex; gap:14px; align-items:center; flex-wrap:wrap;
+  padding-bottom:10px; border-bottom:1px solid var(--line); margin-bottom:8px}
+.herohead img.face{width:64px; height:64px; border:2px solid var(--img-bd);
   padding:2px; background:var(--img-bg); box-shadow:0 4px 14px var(--img-sh)}
 .herohead .who{flex:1; min-width:220px}
-.herohead h3{margin:0; font-family:"STKaiti","KaiTi",serif; font-size:28px;
+.herohead h3{margin:0; font-family:"STKaiti","KaiTi",serif; font-size:24px;
   letter-spacing:.1em; color:var(--ink1)}
-.herohead h3 em{font-style:normal; font-size:13px; letter-spacing:.16em; color:var(--ink3);
-  margin-left:10px; font-family:inherit}
-.herohead p{margin:4px 0 0; font-size:13.2px; color:var(--ink2)}
-.herohead .skills{display:flex; gap:9px}
+.herohead h3 em{font-style:normal; font-size:12px; letter-spacing:.16em; color:var(--ink3);
+  margin-left:8px; font-family:inherit}
+.herohead p{margin:2px 0 0; font-size:12.6px; color:var(--ink2)}
+.herohead .skills{display:flex; gap:7px}
 .herohead .skills figure{margin:0; text-align:center}
-.herohead .skills img{width:46px; height:46px; border:1px solid var(--img-bd); display:block}
-.herohead .skills figcaption{font-size:10.5px; color:var(--ink3); margin-top:4px; letter-spacing:.02em}
+.herohead .skills img{width:40px; height:40px; border:1px solid var(--img-bd); display:block}
+.herohead .skills figcaption{font-size:10px; color:var(--ink3); margin-top:2px; letter-spacing:.02em}
 
-.layer{display:grid; grid-template-columns:78px 1fr; gap:14px; padding:15px 10px 15px 4px;
-  border-bottom:1px dashed var(--line2)}
+.layer{display:grid; grid-template-columns:60px 1fr; gap:10px; padding:4px 6px 4px 2px;
+  border-bottom:none}
 .layer:last-child{border-bottom:none}
-.layer .lvl{text-align:center; padding-top:3px; border-right:1px dotted var(--line2)}
-.layer .lvl b{display:block; font-family:"STKaiti","KaiTi",serif; font-size:24px;
+.layer .lvl{text-align:center; padding-top:1px; border-right:none}
+.layer .lvl b{display:block; font-family:"STKaiti","KaiTi",serif; font-size:20px;
   color:var(--ink1); line-height:1.1}
-.layer .lvl span{display:block; font-size:13px; letter-spacing:.1em; color:var(--ink2);
-  margin-top:5px; font-weight:700}
-.layer .lvl i{display:block; font-style:normal; font-size:10.4px; color:var(--ink3);
-  margin-top:4px; padding-top:4px; border-top:1px dotted var(--line2); line-height:1.45}
-.nodes{display:grid; grid-template-columns:repeat(3,1fr); gap:11px; align-items:stretch}
-.node{display:flex; align-items:flex-start; gap:10px; padding:10px 11px; border:1px solid var(--line2);
+.layer .lvl span{display:block; font-size:12px; letter-spacing:.1em; color:var(--ink2);
+  margin-top:2px; font-weight:700}
+.layer .lvl i{display:block; font-style:normal; font-size:10px; color:var(--ink3);
+  margin-top:2px; padding-top:2px; border-top:none; line-height:1.3}
+.nodes{display:grid; grid-template-columns:repeat(3,1fr); gap:8px; align-items:stretch}
+.node{display:flex; align-items:flex-start; gap:8px; padding:7px 9px; border:0;
   background:var(--wash-2); position:relative}
-.node.attr{background:var(--tint-2); border-color:var(--line3)}
-.node img{width:48px; height:48px; flex:0 0 48px; border:1px solid var(--img-bd);
+.node.attr{background:var(--tint-2)}
+.node img{width:40px; height:40px; flex:0 0 40px; border:1px solid var(--img-bd);
   box-shadow:0 2px 5px var(--img-sh)}
 .node .txt{min-width:0}
-.node h4{margin:0 0 3px; font-size:14.5px; letter-spacing:.02em; color:var(--ink0); line-height:1.35}
-.dir{display:inline-block; width:16px; height:16px; line-height:15px; text-align:center;
-  font-size:10.5px; border-radius:50%; color:var(--dir-fg); margin-right:5px; vertical-align:1px;
+.node h4{margin:0 0 1px; font-size:13.6px; letter-spacing:.02em; color:var(--ink0); line-height:1.3}
+.dir{display:inline-block; width:15px; height:15px; line-height:14px; text-align:center;
+  font-size:10px; border-radius:50%; color:var(--dir-fg); margin-right:4px; vertical-align:1px;
   font-family:ui-monospace,Consolas,monospace; font-weight:400}
 .node h4 .swapmark{display:inline-block; margin-left:6px; font-size:9.5px; letter-spacing:.08em;
   color:var(--warn); border:1px solid var(--warn); padding:0 3px; border-radius:2px;
   vertical-align:1px; font-weight:400}
-.node p{margin:0; font-size:12.6px; line-height:1.6; color:var(--ink1)}
-.node .nums{display:block; margin-top:5px; font-size:11.5px; color:var(--gold-deep);
-  letter-spacing:.01em; line-height:1.55; padding-left:7px; border-left:1px solid var(--gold-line)}
+.node p{margin:0; font-size:12.2px; line-height:1.46; color:var(--ink1)}
+.node .nums{display:block; margin-top:2px; font-size:11.2px; color:var(--gold-deep);
+  letter-spacing:.01em; line-height:1.38; padding-left:6px; border-left:1px solid var(--gold-line)}
 /* A614（用户 11-29）：悬停天赋节点弹出「升级后技能」——与头部技能悬停栏同款，
    但左缘对齐节点，且 hover 时整节点抬到最前，避免下一层的卡片盖住提示。 */
 .node:hover{z-index:10}
-/* A616：锚在图标下沿（节点 padding 10 + 1px 边框 + 48px 图标＝59px），
+/* A616：锚在图标下沿（现紧凑排版：节点 padding 7 + 无边框 + 40px 图标＝47px），
    不再贴整张卡的底边——卡片文字多时提示会离图标很远。 */
-.node .ttip{display:none; position:absolute; top:59px; left:11px; margin-top:4px;
+.node .ttip{display:none; position:absolute; top:47px; left:9px; margin-top:4px;
  width:280px; max-width:88vw; padding:10px 12px; z-index:60; text-align:left; cursor:default;
  border:1px solid var(--line3); background:var(--paper-2);
  box-shadow:0 10px 28px rgba(0,0,0,.45)}
@@ -3579,7 +3581,7 @@ else{window.addEventListener('load',ready,{once:true});setTimeout(hide,4000);}
  </div></article></div>
 </section>
 <div class="seal">杜隆塔尔<br>兽王战役</div>
-<footer class="foot"><div class="foot-src"><span>图鉴更新于 2026-12-19 13:07</span></div><div class="qq">[QQ群]杜隆塔尔的建立 <b>838476146</b></div><nav class="foot-nav"><a href="index.html">← 专题首页</a><a href="#top">↑ 回到顶部</a></nav></footer><script>
+<footer class="foot"><div class="foot-src"><span>图鉴更新于 2026-12-19 14:01</span></div><div class="qq">[QQ群]杜隆塔尔的建立 <b>838476146</b></div><nav class="foot-nav"><a href="index.html">← 专题首页</a><a href="#top">↑ 回到顶部</a></nav></footer><script>
 const cards=[...document.querySelectorAll('.card')];
 /* 档位 / 槽位 / 来源：每行独立多选，行内 OR、行间 AND */
 const GROUPS=['tier','slot','kind'];

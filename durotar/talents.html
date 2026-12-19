@@ -214,58 +214,60 @@ h2.sec::after{content:""; flex:1; height:1px; background:
   linear-gradient(90deg,var(--line4),transparent)}
 
 /* 天赋：英雄 */
-.hero{margin:52px 0 0; padding:24px 24px 28px; position:relative;
+/* 一屏装下一位英雄 6 层：压紧层/节点间距与字号，去掉层间虚线、层标右侧虚线、
+   节点卡片边框；节点改用浅底分隔，不再画「格子之间的分割线」。 */
+.hero{margin:30px 0 0; padding:14px 20px 16px; position:relative;
   border:1px solid var(--line); background:var(--wash-1)}
-.hero::after{content:""; position:absolute; inset:6px; border:1px solid var(--line2);
+.hero::after{content:""; position:absolute; inset:4px; border:1px solid var(--line2);
   pointer-events:none}
-.herohead{display:flex; gap:20px; align-items:center; flex-wrap:wrap;
-  padding-bottom:18px; border-bottom:1px solid var(--line); margin-bottom:14px}
-.herohead img.face{width:90px; height:90px; border:2px solid var(--img-bd);
+.herohead{display:flex; gap:14px; align-items:center; flex-wrap:wrap;
+  padding-bottom:10px; border-bottom:1px solid var(--line); margin-bottom:8px}
+.herohead img.face{width:64px; height:64px; border:2px solid var(--img-bd);
   padding:2px; background:var(--img-bg); box-shadow:0 4px 14px var(--img-sh)}
 .herohead .who{flex:1; min-width:220px}
-.herohead h3{margin:0; font-family:"STKaiti","KaiTi",serif; font-size:28px;
+.herohead h3{margin:0; font-family:"STKaiti","KaiTi",serif; font-size:24px;
   letter-spacing:.1em; color:var(--ink1)}
-.herohead h3 em{font-style:normal; font-size:13px; letter-spacing:.16em; color:var(--ink3);
-  margin-left:10px; font-family:inherit}
-.herohead p{margin:4px 0 0; font-size:13.2px; color:var(--ink2)}
-.herohead .skills{display:flex; gap:9px}
+.herohead h3 em{font-style:normal; font-size:12px; letter-spacing:.16em; color:var(--ink3);
+  margin-left:8px; font-family:inherit}
+.herohead p{margin:2px 0 0; font-size:12.6px; color:var(--ink2)}
+.herohead .skills{display:flex; gap:7px}
 .herohead .skills figure{margin:0; text-align:center}
-.herohead .skills img{width:46px; height:46px; border:1px solid var(--img-bd); display:block}
-.herohead .skills figcaption{font-size:10.5px; color:var(--ink3); margin-top:4px; letter-spacing:.02em}
+.herohead .skills img{width:40px; height:40px; border:1px solid var(--img-bd); display:block}
+.herohead .skills figcaption{font-size:10px; color:var(--ink3); margin-top:2px; letter-spacing:.02em}
 
-.layer{display:grid; grid-template-columns:78px 1fr; gap:14px; padding:15px 10px 15px 4px;
-  border-bottom:1px dashed var(--line2)}
+.layer{display:grid; grid-template-columns:60px 1fr; gap:10px; padding:4px 6px 4px 2px;
+  border-bottom:none}
 .layer:last-child{border-bottom:none}
-.layer .lvl{text-align:center; padding-top:3px; border-right:1px dotted var(--line2)}
-.layer .lvl b{display:block; font-family:"STKaiti","KaiTi",serif; font-size:24px;
+.layer .lvl{text-align:center; padding-top:1px; border-right:none}
+.layer .lvl b{display:block; font-family:"STKaiti","KaiTi",serif; font-size:20px;
   color:var(--ink1); line-height:1.1}
-.layer .lvl span{display:block; font-size:13px; letter-spacing:.1em; color:var(--ink2);
-  margin-top:5px; font-weight:700}
-.layer .lvl i{display:block; font-style:normal; font-size:10.4px; color:var(--ink3);
-  margin-top:4px; padding-top:4px; border-top:1px dotted var(--line2); line-height:1.45}
-.nodes{display:grid; grid-template-columns:repeat(3,1fr); gap:11px; align-items:stretch}
-.node{display:flex; align-items:flex-start; gap:10px; padding:10px 11px; border:1px solid var(--line2);
+.layer .lvl span{display:block; font-size:12px; letter-spacing:.1em; color:var(--ink2);
+  margin-top:2px; font-weight:700}
+.layer .lvl i{display:block; font-style:normal; font-size:10px; color:var(--ink3);
+  margin-top:2px; padding-top:2px; border-top:none; line-height:1.3}
+.nodes{display:grid; grid-template-columns:repeat(3,1fr); gap:8px; align-items:stretch}
+.node{display:flex; align-items:flex-start; gap:8px; padding:7px 9px; border:0;
   background:var(--wash-2); position:relative}
-.node.attr{background:var(--tint-2); border-color:var(--line3)}
-.node img{width:48px; height:48px; flex:0 0 48px; border:1px solid var(--img-bd);
+.node.attr{background:var(--tint-2)}
+.node img{width:40px; height:40px; flex:0 0 40px; border:1px solid var(--img-bd);
   box-shadow:0 2px 5px var(--img-sh)}
 .node .txt{min-width:0}
-.node h4{margin:0 0 3px; font-size:14.5px; letter-spacing:.02em; color:var(--ink0); line-height:1.35}
-.dir{display:inline-block; width:16px; height:16px; line-height:15px; text-align:center;
-  font-size:10.5px; border-radius:50%; color:var(--dir-fg); margin-right:5px; vertical-align:1px;
+.node h4{margin:0 0 1px; font-size:13.6px; letter-spacing:.02em; color:var(--ink0); line-height:1.3}
+.dir{display:inline-block; width:15px; height:15px; line-height:14px; text-align:center;
+  font-size:10px; border-radius:50%; color:var(--dir-fg); margin-right:4px; vertical-align:1px;
   font-family:ui-monospace,Consolas,monospace; font-weight:400}
 .node h4 .swapmark{display:inline-block; margin-left:6px; font-size:9.5px; letter-spacing:.08em;
   color:var(--warn); border:1px solid var(--warn); padding:0 3px; border-radius:2px;
   vertical-align:1px; font-weight:400}
-.node p{margin:0; font-size:12.6px; line-height:1.6; color:var(--ink1)}
-.node .nums{display:block; margin-top:5px; font-size:11.5px; color:var(--gold-deep);
-  letter-spacing:.01em; line-height:1.55; padding-left:7px; border-left:1px solid var(--gold-line)}
+.node p{margin:0; font-size:12.2px; line-height:1.46; color:var(--ink1)}
+.node .nums{display:block; margin-top:2px; font-size:11.2px; color:var(--gold-deep);
+  letter-spacing:.01em; line-height:1.38; padding-left:6px; border-left:1px solid var(--gold-line)}
 /* A614（用户 11-29）：悬停天赋节点弹出「升级后技能」——与头部技能悬停栏同款，
    但左缘对齐节点，且 hover 时整节点抬到最前，避免下一层的卡片盖住提示。 */
 .node:hover{z-index:10}
-/* A616：锚在图标下沿（节点 padding 10 + 1px 边框 + 48px 图标＝59px），
+/* A616：锚在图标下沿（现紧凑排版：节点 padding 7 + 无边框 + 40px 图标＝47px），
    不再贴整张卡的底边——卡片文字多时提示会离图标很远。 */
-.node .ttip{display:none; position:absolute; top:59px; left:11px; margin-top:4px;
+.node .ttip{display:none; position:absolute; top:47px; left:9px; margin-top:4px;
  width:280px; max-width:88vw; padding:10px 12px; z-index:60; text-align:left; cursor:default;
  border:1px solid var(--line3); background:var(--paper-2);
  box-shadow:0 10px 28px rgba(0,0,0,.45)}
@@ -933,7 +935,7 @@ else{window.addEventListener('load',ready,{once:true});setTimeout(hide,4000);}
  <div class="tp-skills"><figure class="hsk tp-sk"><img src="data:image/webp;base64,UklGRhQEAABXRUJQVlA4IAgEAACQEgCdASowADAAPoU4kkglI6GhON24AKAQiWwArDKEgbSBLM/bdftoDyQHB/UVtpvMB0LfOA/s3WPegB5cHsb/unamzR3PL89wHvde8vybcVztSMm8Sulimh+SHUKXZnfj1a4XBXvwKju5Iy9hqD+VNZX/9yt1nTqWm78U7U26a2nsbRy76OR4DBpJx1a5nmU3XxpA/r6wrelsXqgAAP7xv/PuxedR/dfoyquaTneubI30Nxqm1ci5/ksSTHH69e69o+Q5eYBoskAVHF618zYjf+mkDRArsIQKDbawXb4wBzyVF8PaUJS1UF/eyB+kJ3L4FrsnXVxc6j/4SU4jS1GJmR2w+pgvBWpR6H3vafK8e9offHuF3ybA47fcR/iHFRMk/pUIa2WVDK136cBcZpEZXa8oHwJTpLo4spP0WcaElEKUJMI5vcIu8oZQGH0WCU+1OzJ1Eoz5E7blFn/OpBz0vPxrIE8Q9XWnFuF1UBY4R4R8z/6AAftbQfuX+1dC5sucOj+YePtuALnGOpiOgW2aP+9/HxwS4/9MMkccPCFHX7Jl1YNQjiUxkg4z4aoerih0dm28KMKE01fkoPiRerWArM+c+cvkz3yNysQdnuFQdF8K0lHXPczlE9IFRJC7cOpxcL2/fbc/inRJ+OsYAz606JRGB6dgVHkIs+Vyv+8yv4Z608Bjznj212rdr28IXWw9lIA2FXwe0gYQe4+0BrWZJODs0/Kv/eEEvSB/39jfp4lpeg6mjl1QRKjlbSFZ7nBpwpVrQy+lsP1bTr7yVWgtaSZ4ZkBWpoTiuYhJalmUspHnE+qROP1Zpm0ItzjXfqWn49CtPuirunQHRhSLJPjqHfuf4BkLhHQdkuTrlXaRCX9rK1vyWGaWRuPIbbmKRq2CNsdfmU11n254d6Up5mXfbOiDwf/6VLBhDxTqvT69HITCtcl+hUHfTWHQbMLxzTcoJLDNrQqkwc8xVLsNWctmESpFJxr9K8SlYjtJaJriL/jzKle5Ki4DIrYaKinzckfQvm0JHVJQ+fo78obsG954K3sMjhvotXhV9dG4lfPlaw8O0OGFTAROKukpzy0GSLAFs+QEslknQkDEmxtKPLSyBT7Ed2rwucAfcDRX5aEgFcivHBKrDnUWMMthfig8vshUtPgD/Q/Lknq9DXP0PZSbry/PuXMhKuZhbhDPRB+10IXis6+DI8fT3PS7KjVeXD2e5C4A/MqVyzIsQBH3GpRnR+IctbJLm73xyOVrjWjtYH47AFl6TyB8VALT+pOi6slBt3ExQ5GtCJTUWs1FKy7y4xjbddy5qKEPe6+sn7Fqxot2Pb897hCDzuHY1B3O89ubcT648F/N/zfybXn/kmIJ5fF7zqOcAAA=" alt=""><span class="tp-sk-n">正义之怒</span><span class="tp-sk-m">Q · 90</span><div class="ttip"><table class="ttipt"><tr><th>名称</th><td>正义之怒</td></tr><tr><th>耗魔</th><td>90</td></tr><tr><th>热键</th><td>Q</td></tr><tr><th>说明</th><td>朝目标地点冲锋，对沿途的敌方地面单位造成伤害并降低其移动速度和攻击速度，范围 725，持续 5 秒（对英雄 3 秒）。<br><br>1级 - 55点伤害，移速降低35%，攻速降低35%。<br>2级 - 95点伤害，移速降低40%，攻速降低40%。<br>3级 - 145点伤害，移速降低45%，攻速降低45%。<br>4级 - 200点伤害，移速降低50%，攻速降低50%。</td></tr></table></div></figure><figure class="hsk tp-sk"><img src="data:image/webp;base64,UklGRpwDAABXRUJQVlA4IJADAAAQEACdASowADAAPo04lEglIyIhMc34oBGJZgCdMypQomFfRdxPMB+qvrYaZzvPM+L5nfX0Z84Dp073ZXxdLxqaRrHl/mfU8z0fV3At9GBXln/w82DcojkPQ6ecmApVrWeZSrMX3cDncjve82wL2x9wR0du858BeUXDKZg3QDbo6SoLRlD89Ii/AAD+5v7hsMKnqdaq1jcM2FlSvHzOHLmK2bUs0WxxrVPY705YLnTbvBTLxOEWj5dLtF58sR7he+xax9+Qfb/roFJxdv2JVdb2wAxYc4SetqZ5a0gZYyqenC7B0eueiHhv6Gub+tQF6DtusMiHOdHeSKb2k4k3vj+AXmt4ja57OgHg1mxyHQ+6Sr4cHXYr+Nbw52BFLXcc0xWv8R5j2XY+avGdXIQlGeCJgo6oervrEf71K4e/KnhJPWIDIHMRe/l9323492QEFXYCTEN4RB9l3YSR2+GeGAsHE4n5dhacUwK5Ps83R2UnuRLjE/FOthND7s7+4//Nb3K5QRdJRTOiPtwTr/VtaYB6hKobSUMJRM9Uh+ZsPsK1c/MKWr9XCoPweQnI5oZpMP6JfoDTzPSVL+IbSfVfMXF24A5RtPAAFFDwrlPn+dlGe5k0CCgdMW0nfMSyacNkXE+Bc1kkkMFlaMmSUvV67P2xkXdDoh1PCbJ7Prsc+nzX2/JhFgtw/3cHRAuhaGTG1dstWa2UwZhVGI27/73V94oV8tQGWf26grI/ACOWodJ5dV/7NwiAS7imskM877KZIv9ROr02mBO2EUlSBt0goa8l0wj+zq2P1MU795FQZMwgLkAPnCMG5cLR04D3QFFCucT71NN7jI+EATBl6aLQl/H51lRysB3mWex1L/7hs5GWZXoR7he14UE4n+nVnr0nhhUssG1Pb2AwnHGrh17KZsnQjZnP6yDXOedZ4Y8GOh73/uZlnb9rtc0rhu9u5PslAAMR5nGrDC5htGAE1Jk+W5cKenMRs/Ou97tixv9OEn5eW4518mH+ln1rvIGWlIg280IdeJJNLiV9FRmhiZcWjg3Qmgzz9TBOKdHjAr4pdQ1QkMoAmb9NSy4muG7OXOvrHw+NXPryeq+n9fH59UBNgvmHqW8/qJR0FA9u2ZvFcydLAZQ1OUpte1UuJJu+kKRLR7oRhIR40W5S+JcR9P/HvXKJB401WE9M4P9ZlCspBbH8DVROOPBUvDVE+HSlP2hAAAA=" alt=""><span class="tp-sk-n">雷霆一击</span><span class="tp-sk-m">W · 70</span><div class="ttip"><table class="ttipt"><tr><th>名称</th><td>雷霆一击</td></tr><tr><th>耗魔</th><td>70</td></tr><tr><th>热键</th><td>W</td></tr><tr><th>说明</th><td>猛击地面，对周围的敌方地面单位造成伤害，并降低其移动速度和攻击速度。<br><br>1级 - 60点伤害，移动速度降低35%，攻击速度降低35%。<br>2级 - 110点伤害，移动速度降低40%，攻击速度降低40%。<br>3级 - 170点伤害，移动速度降低45%，攻击速度降低45%。<br>4级 - 240点伤害，移动速度降低50%，攻击速度降低50%。</td></tr></table></div></figure><figure class="hsk tp-sk"><img src="data:image/webp;base64,UklGRgADAABXRUJQVlA4IPQCAAAwDACdASowADAAPpU6mEgloyKhMdZt+LASiWIAw97rvbGA3kV3FQI7psJiMA7RAwJWQhM8w4Do5om6rpElOWz5KybIlqGuI323LwcqaijA3AvmNtiQpCHlADkvOEISlWW7G15StfrnBD6AAP7xv/Puxjlt/wQTzxZxnIC5VpBmjk6+wiEvTfDZaFsBw2ModUw0AU9M5TUKXquVOeu2nGrf2emFUUHbI1+o0V/YE+q3scMRN7L5uGaTy95C/sJTnz3gxis1yn1AomXUvXyV9Kb8M0NrnVwMW+kTNpnkt4ddQSAn+Xoa4gtgue4WPuPXDS6pB+xhKu/emGM9Ivk5aeHq/fSc25q/OxNLyNwLEKmBrWa+9DCdkwMG9E9W/dWbxtjwAfxA/fwEk9QHRFM97GbFQZhSXSslZhH8derFSD6gzVEsulziCn/kQ5eONzUdtFtut1Zn23cvKO7ipg8hJYDNha751hNFQSYBLYGG5P5B7JsV+WDxYfejIeouTW2yrk+D+ZmHwJksnsUznwbYfNFfTs/ICAXpYYAyEOGKS+BL8lT5rkw6fEPciu/JO4MAatohAceGfJQglHJTdXeLLqx9bYaGHFi1sYZInXDrkmN9zXZyhEmPD/J9eRU3czlLbvLTjh56+YpnGTbeLtsWCJtphLanBqzWTrnitEWDOwUJi33F0zF2iAqJiL7+IehuYOfj+zxfBrvP+p/j7SP8rAYT8+jeYIMgD80vG0TOsVP28nXw1UHu9EnN2Ig/nfeQel0ZJB+TzSzBhOiute5cOhAawKYNwONobEck4CnlFFrAQfJfulcIgSbL6k2QG340etqXTill/r62c/tj8YlB/qcXauUFlmVV3fuU/gnOFbDPTafMUGnNxXxsyOl8cP39pO/oZN9RfQSjvH/edqXjOWh7vESACasC4GHZ9gbFByl0NX+PogVYGanPmFrDZPptlalSAdQv0BDPyRxzCT5rUGVqZCCwsF1bs6+5hUDb/BqBBBvoAAA=" alt=""><span class="tp-sk-n">猛击</span><span class="tp-sk-m">E</span><div class="ttip"><table class="ttipt"><tr><th>名称</th><td>猛击</td></tr><tr><th>耗魔</th><td>—</td></tr><tr><th>热键</th><td>E</td></tr><tr><th>说明</th><td>普通攻击有 10% 的几率造成额外伤害，并使目标昏迷。<br><br>1级 - 造成60点额外伤害，昏迷1秒（对英雄0.6秒）。<br>2级 - 造成85点额外伤害，昏迷1.1秒（对英雄0.7秒）。<br>3级 - 造成105点额外伤害，昏迷1.2秒（对英雄0.75秒）。<br>4级 - 造成120点额外伤害，昏迷1.3秒（对英雄0.8秒）。</td></tr></table></div></figure><figure class="hsk tp-sk"><img src="data:image/webp;base64,UklGRs4CAABXRUJQVlA4IMICAAAwDQCdASowADAAPp1Gnkqlo6KhpzgLaLATiWwAnTLCM3yIrK2J4q0MjbyeMB1Kd6WlCOlmuJCBVrwczIT4c2gg5vOGGCUaYxgvVbh13Nv7ZzbXStGsHvc77Y9IUORxQBp7qrKNRtX/I+HyK/C6NzUPjQAA/t49bhFCp6v9Hk/HoQLE38/bskR9+RaaCl5YLSfwqOmx2pyf1uokb1a93tgu2Lc60C5PtERPEn+L4zidwL7e8kVZCHhwqrR+i3cNWorJOfPBtESxXbkZ7tVvxLyPo5WEnb8/ukxpTslrmJfcHY538FNnD+H1ric//7c3f3jFWYULrebMlhNo3L+UMRcHr5ICgjWIL88llBkpTCoSA1sHhk+zDPLv1aVXSuK2edoLOXMaHzEo/sSuBF8TR69SOfhS58dDETPRSHmZSnFlaaPTFsRSiqTXxd7x34xyiL7zm1td6jLD6jJQ1RURtGw6TNexLFMKUrGWrwLFI6Q47mp8IdnPpuM2VSoQDya2vRX6Uj6N47tDmc0ys8TWnsxlJBgBcL4QwEuUMk+EwyB4mMae43ySLR2stuNLkmYC33LTC2d4vwwkURpc6VGGPz2Pps/gf5h/0nmyg+fMozPOslttXWU6ZoeV9gJIWh/WgRgSgi/gIeZcbhUcu75o5cMLcP5TBKAtxhaTksis6Rn95/5v6zfcp59992uN9OWBs3742HBONmoA98h3gJ9YK2J0SP3fOiNmgc+c5qLG6GAA3s+d7BUgUR7x5ObTCqGA6OE6OTHgDd697IOmgOTCEwu+ac0CTevzfHmpADFWKFgOo756dMc7w4NNqP0KbXpxiwpfivrAFX1rU1KlALN/fqhDVrlABgQP5PECZsrfkWQ4YlV/s59kD2/Ih6uwpp2x2NdgIPs3VV17u9F8RHbWLDdgEEhQR2YIvB4zU5w8NLnI6wAA" alt=""><span class="tp-sk-n">复活术</span><span class="tp-sk-m">R · 150</span><div class="ttip"><table class="ttipt"><tr><th>名称</th><td>复活术</td></tr><tr><th>耗魔</th><td>150</td></tr><tr><th>热键</th><td>R</td></tr><tr><th>说明</th><td>复活周围友方单位的尸体。<br><br>1级 - 复活4具友方单位。<br>2级 - 复活6具友方单位。</td></tr></table></div></figure></div>
 </article></div>
 </section>
-<footer class="foot"><div class="foot-src"><span>图鉴更新于 2026-12-19 13:07</span></div><div class="qq">[QQ群]杜隆塔尔的建立 <b>838476146</b></div><nav class="foot-nav"><a href="index.html">← 专题首页</a><a href="#top">↑ 回到顶部</a></nav></footer><script>
+<footer class="foot"><div class="foot-src"><span>图鉴更新于 2026-12-19 14:01</span></div><div class="qq">[QQ群]杜隆塔尔的建立 <b>838476146</b></div><nav class="foot-nav"><a href="index.html">← 专题首页</a><a href="#top">↑ 回到顶部</a></nav></footer><script>
 /* 英雄 / 方向 / 层位：每组独立多选，组内 OR、组间 AND；点「全部」清空本组 */
 const tNodes=[...document.querySelectorAll('.node')];
 const tLayers=[...document.querySelectorAll('.layer')];
