@@ -664,9 +664,9 @@ else{window.addEventListener('load',ready,{once:true});setTimeout(hide,4000);}
    <button class="chip vchip on" data-view="grid">网格</button>
    <button class="chip vchip" data-view="list">列表</button></div>
   <div class="fgroup viewsw"><em>显示</em>
-   <button class="chip dchip on" data-part="affix">属性</button>
-   <button class="chip dchip" data-part="srcs">来源</button>
-   <button class="chip dchip" data-part="flavor">趣闻</button></div>
+   <button type="button" class="chip dchip on" data-part="affix" title="多选切换本册显示项">属性</button>
+   <button type="button" class="chip dchip" data-part="srcs" title="多选切换本册显示项">来源</button>
+   <button type="button" class="chip dchip" data-part="flavor" title="多选切换本册显示项">趣闻</button></div>
   <div class="search"><input id="q" type="search" placeholder="搜索名称 / 词条 / 关卡 / 首领或野怪…"></div>
   <span class="count" id="cnt">224 / 224</span>
  </div>
@@ -3585,7 +3585,7 @@ else{window.addEventListener('load',ready,{once:true});setTimeout(hide,4000);}
  </div></article></div>
 </section>
 <div class="seal">杜隆塔尔<br>兽王战役</div>
-<footer class="foot"><div class="foot-src"><span>图鉴更新于 2026-12-19 15:22</span></div><div class="qq">[QQ群]杜隆塔尔的建立 <b>838476146</b></div><nav class="foot-nav"><a href="index.html">← 专题首页</a><a href="#top">↑ 回到顶部</a></nav></footer><script>
+<footer class="foot"><div class="foot-src"><span>图鉴更新于 2026-12-19 15:41</span></div><div class="qq">[QQ群]杜隆塔尔的建立 <b>838476146</b></div><nav class="foot-nav"><a href="index.html">← 专题首页</a><a href="#top">↑ 回到顶部</a></nav></footer><script>
 const cards=[...document.querySelectorAll('.card')];
 /* 档位 / 槽位 / 来源：每行独立多选，行内 OR、行间 AND */
 const GROUPS=['tier','slot','kind'];
