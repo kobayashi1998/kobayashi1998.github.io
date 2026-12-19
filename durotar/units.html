@@ -219,6 +219,9 @@ h2.sec::after{content:""; flex:1; height:1px; background:
    节点卡片边框；节点改用浅底分隔，不再画「格子之间的分割线」。 */
 .hero{margin:30px 0 0; padding:14px 20px 16px; position:relative;
   border:1px solid var(--line); background:var(--wash-1)}
+/* 每个 .hero 都是 .sheet > * 的独立层叠上下文（z-index:2）；悬停本英雄图标时把
+   整块提到所有英雄盒子之上，否则靠下的悬停栏会被后面的英雄盒子盖住。 */
+.hero:has(.node img:hover),.hero:has(.hsk img:hover){z-index:30}
 .hero::after{content:""; position:absolute; inset:4px; border:1px solid var(--line2);
   pointer-events:none}
 .herohead{display:flex; gap:14px; align-items:center; flex-wrap:wrap;
@@ -272,7 +275,8 @@ h2.sec::after{content:""; flex:1; height:1px; background:
  width:280px; max-width:88vw; padding:10px 12px; z-index:60; text-align:left; cursor:default;
  border:1px solid var(--line3); background:var(--paper-2);
  box-shadow:0 10px 28px rgba(0,0,0,.45)}
-.node:hover .ttip,.node:focus-within .ttip{display:block}
+/* 只认图标本身悬停（鼠标移进节点文字区不弹出）。 */
+.node img:hover ~ .ttip{display:block}
 .ttip-h{display:block; margin-bottom:5px; padding-bottom:4px; font-size:11.5px;
  font-weight:700; letter-spacing:.06em; color:var(--gold-deep); border-bottom:1px solid var(--line2)}
 
@@ -471,7 +475,7 @@ footer.foot .foot-nav a:hover{border-bottom-color:var(--link)}
  width:288px; padding:10px 12px; z-index:60; text-align:left; cursor:default;
  border:1px solid var(--line3); background:var(--paper-2);
  box-shadow:0 10px 28px rgba(0,0,0,.45)}
-.hsk:hover .ttip, .hsk:focus-within .ttip{display:block}
+.hsk img:hover ~ .ttip{display:block}
 table.ttipt{width:100%; border-collapse:collapse; font-size:12px; line-height:1.55}
 table.ttipt th, table.ttipt td{border-top:1px solid var(--line2); padding:3px 5px;
  text-align:left; vertical-align:top}
@@ -1643,7 +1647,7 @@ else{window.addEventListener('load',ready,{once:true});setTimeout(hide,4000);}
 <tr data-k="enemy" data-c="enemy" data-p="preset" data-d="" data-f="库尔提拉斯" data-own="玩家 7 / 玩家 8 / 玩家 9" data-uid="hatw" data-s="奥术塔 hatw 塞拉摩城 塞拉摩城 反噬 afbt 暴露 ahta 魔法岗哨 adts 塞拉摩城 orcx03b 护甲 5（大型） · 攻击类型 穿刺 · 射程 900   库尔提拉斯 玩家 7 / 玩家 8 / 玩家 9   " data-map="orcx03b"><td class="nm"><div class="mg-nmwrap"><span class="mg-face ic212" title="奥术塔的图标" data-ic="BTNHumanArcaneTower.blp"></span><div class="mg-nmtxt"><b>奥术塔</b><span class="mg-tag enemy">敌人</span><span class="mg-tag fam" title="族系：库尔提拉斯">库尔提拉斯</span><span class="mg-tag bldg" title="这座建筑带武器，会主动攻击，按单位属性列出攻击力与 DPS">建筑 · 可攻击</span><br><span class="mg-lv" title="单位等级：英雄按摆放时设定的等级，其余按单位自身等级">1 级</span><span class="mg-attr" title="护甲 5（大型） · 攻击类型 穿刺 · 射程 900 · 视野 1600 · 武器类型 箭矢 ｜ 血量 = 1050">生命 <b>1050</b></span><span class="mg-attr" title="护甲 5（大型） · 攻击类型 穿刺 · 射程 900 · 视野 1600 · 武器类型 箭矢">护甲 <b>5</b></span><span class="mg-attr">护甲类型 大型</span><br><span class="mg-attr" title="(7 + 1×3 骰)/1 秒 = 9.00">攻击DPS <b>9.0</b></span><span class="mg-attr">攻击类型 穿刺</span><span class="mg-attr">射程 900</span><span class="mg-attr">移动方式 _</span></div></div></td><td class="ab"><span class="mg-ab"><i class="has-ic ic236" title="单位技能" data-a="Afbt">反噬</i><i class="has-ic ic213" title="单位技能" data-a="AHta">暴露</i><i class="has-ic ic111" title="单位技能" data-a="Adts">魔法岗哨</i></span></td><td class="dp"><span class="mg-none">—</span></td></tr>
 </tbody></table></div></section>
 <p class="mg-foot">◆ 杜隆塔尔的建立 · 图鉴：敌对单位 ◆</p>
-<footer class="foot"><div class="foot-src"><span>图鉴更新于 2026-12-19 14:22</span></div><div class="qq">[QQ群]杜隆塔尔的建立 <b>838476146</b></div><nav class="foot-nav"><a href="index.html">← 专题首页</a><a href="#top">↑ 回到顶部</a></nav></footer>
+<footer class="foot"><div class="foot-src"><span>图鉴更新于 2026-12-19 15:22</span></div><div class="qq">[QQ群]杜隆塔尔的建立 <b>838476146</b></div><nav class="foot-nav"><a href="index.html">← 专题首页</a><a href="#top">↑ 回到顶部</a></nav></footer>
 </div></div>
 <script>
 (function(){var d=document,b=d.getElementById('themeBtn');if(!b)return;
