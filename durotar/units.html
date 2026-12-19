@@ -215,58 +215,60 @@ h2.sec::after{content:""; flex:1; height:1px; background:
   linear-gradient(90deg,var(--line4),transparent)}
 
 /* 天赋：英雄 */
-.hero{margin:52px 0 0; padding:24px 24px 28px; position:relative;
+/* 一屏装下一位英雄 6 层：压紧层/节点间距与字号，去掉层间虚线、层标右侧虚线、
+   节点卡片边框；节点改用浅底分隔，不再画「格子之间的分割线」。 */
+.hero{margin:30px 0 0; padding:14px 20px 16px; position:relative;
   border:1px solid var(--line); background:var(--wash-1)}
-.hero::after{content:""; position:absolute; inset:6px; border:1px solid var(--line2);
+.hero::after{content:""; position:absolute; inset:4px; border:1px solid var(--line2);
   pointer-events:none}
-.herohead{display:flex; gap:20px; align-items:center; flex-wrap:wrap;
-  padding-bottom:18px; border-bottom:1px solid var(--line); margin-bottom:14px}
-.herohead img.face{width:90px; height:90px; border:2px solid var(--img-bd);
+.herohead{display:flex; gap:14px; align-items:center; flex-wrap:wrap;
+  padding-bottom:10px; border-bottom:1px solid var(--line); margin-bottom:8px}
+.herohead img.face{width:64px; height:64px; border:2px solid var(--img-bd);
   padding:2px; background:var(--img-bg); box-shadow:0 4px 14px var(--img-sh)}
 .herohead .who{flex:1; min-width:220px}
-.herohead h3{margin:0; font-family:"STKaiti","KaiTi",serif; font-size:28px;
+.herohead h3{margin:0; font-family:"STKaiti","KaiTi",serif; font-size:24px;
   letter-spacing:.1em; color:var(--ink1)}
-.herohead h3 em{font-style:normal; font-size:13px; letter-spacing:.16em; color:var(--ink3);
-  margin-left:10px; font-family:inherit}
-.herohead p{margin:4px 0 0; font-size:13.2px; color:var(--ink2)}
-.herohead .skills{display:flex; gap:9px}
+.herohead h3 em{font-style:normal; font-size:12px; letter-spacing:.16em; color:var(--ink3);
+  margin-left:8px; font-family:inherit}
+.herohead p{margin:2px 0 0; font-size:12.6px; color:var(--ink2)}
+.herohead .skills{display:flex; gap:7px}
 .herohead .skills figure{margin:0; text-align:center}
-.herohead .skills img{width:46px; height:46px; border:1px solid var(--img-bd); display:block}
-.herohead .skills figcaption{font-size:10.5px; color:var(--ink3); margin-top:4px; letter-spacing:.02em}
+.herohead .skills img{width:40px; height:40px; border:1px solid var(--img-bd); display:block}
+.herohead .skills figcaption{font-size:10px; color:var(--ink3); margin-top:2px; letter-spacing:.02em}
 
-.layer{display:grid; grid-template-columns:78px 1fr; gap:14px; padding:15px 10px 15px 4px;
-  border-bottom:1px dashed var(--line2)}
+.layer{display:grid; grid-template-columns:60px 1fr; gap:10px; padding:4px 6px 4px 2px;
+  border-bottom:none}
 .layer:last-child{border-bottom:none}
-.layer .lvl{text-align:center; padding-top:3px; border-right:1px dotted var(--line2)}
-.layer .lvl b{display:block; font-family:"STKaiti","KaiTi",serif; font-size:24px;
+.layer .lvl{text-align:center; padding-top:1px; border-right:none}
+.layer .lvl b{display:block; font-family:"STKaiti","KaiTi",serif; font-size:20px;
   color:var(--ink1); line-height:1.1}
-.layer .lvl span{display:block; font-size:13px; letter-spacing:.1em; color:var(--ink2);
-  margin-top:5px; font-weight:700}
-.layer .lvl i{display:block; font-style:normal; font-size:10.4px; color:var(--ink3);
-  margin-top:4px; padding-top:4px; border-top:1px dotted var(--line2); line-height:1.45}
-.nodes{display:grid; grid-template-columns:repeat(3,1fr); gap:11px; align-items:stretch}
-.node{display:flex; align-items:flex-start; gap:10px; padding:10px 11px; border:1px solid var(--line2);
+.layer .lvl span{display:block; font-size:12px; letter-spacing:.1em; color:var(--ink2);
+  margin-top:2px; font-weight:700}
+.layer .lvl i{display:block; font-style:normal; font-size:10px; color:var(--ink3);
+  margin-top:2px; padding-top:2px; border-top:none; line-height:1.3}
+.nodes{display:grid; grid-template-columns:repeat(3,1fr); gap:8px; align-items:stretch}
+.node{display:flex; align-items:flex-start; gap:8px; padding:7px 9px; border:0;
   background:var(--wash-2); position:relative}
-.node.attr{background:var(--tint-2); border-color:var(--line3)}
-.node img{width:48px; height:48px; flex:0 0 48px; border:1px solid var(--img-bd);
+.node.attr{background:var(--tint-2)}
+.node img{width:40px; height:40px; flex:0 0 40px; border:1px solid var(--img-bd);
   box-shadow:0 2px 5px var(--img-sh)}
 .node .txt{min-width:0}
-.node h4{margin:0 0 3px; font-size:14.5px; letter-spacing:.02em; color:var(--ink0); line-height:1.35}
-.dir{display:inline-block; width:16px; height:16px; line-height:15px; text-align:center;
-  font-size:10.5px; border-radius:50%; color:var(--dir-fg); margin-right:5px; vertical-align:1px;
+.node h4{margin:0 0 1px; font-size:13.6px; letter-spacing:.02em; color:var(--ink0); line-height:1.3}
+.dir{display:inline-block; width:15px; height:15px; line-height:14px; text-align:center;
+  font-size:10px; border-radius:50%; color:var(--dir-fg); margin-right:4px; vertical-align:1px;
   font-family:ui-monospace,Consolas,monospace; font-weight:400}
 .node h4 .swapmark{display:inline-block; margin-left:6px; font-size:9.5px; letter-spacing:.08em;
   color:var(--warn); border:1px solid var(--warn); padding:0 3px; border-radius:2px;
   vertical-align:1px; font-weight:400}
-.node p{margin:0; font-size:12.6px; line-height:1.6; color:var(--ink1)}
-.node .nums{display:block; margin-top:5px; font-size:11.5px; color:var(--gold-deep);
-  letter-spacing:.01em; line-height:1.55; padding-left:7px; border-left:1px solid var(--gold-line)}
+.node p{margin:0; font-size:12.2px; line-height:1.46; color:var(--ink1)}
+.node .nums{display:block; margin-top:2px; font-size:11.2px; color:var(--gold-deep);
+  letter-spacing:.01em; line-height:1.38; padding-left:6px; border-left:1px solid var(--gold-line)}
 /* A614（用户 11-29）：悬停天赋节点弹出「升级后技能」——与头部技能悬停栏同款，
    但左缘对齐节点，且 hover 时整节点抬到最前，避免下一层的卡片盖住提示。 */
 .node:hover{z-index:10}
-/* A616：锚在图标下沿（节点 padding 10 + 1px 边框 + 48px 图标＝59px），
+/* A616：锚在图标下沿（现紧凑排版：节点 padding 7 + 无边框 + 40px 图标＝47px），
    不再贴整张卡的底边——卡片文字多时提示会离图标很远。 */
-.node .ttip{display:none; position:absolute; top:59px; left:11px; margin-top:4px;
+.node .ttip{display:none; position:absolute; top:47px; left:9px; margin-top:4px;
  width:280px; max-width:88vw; padding:10px 12px; z-index:60; text-align:left; cursor:default;
  border:1px solid var(--line3); background:var(--paper-2);
  box-shadow:0 10px 28px rgba(0,0,0,.45)}
@@ -660,6 +662,9 @@ table.mg-t td.dp{width:27%;min-width:190px}
 .mg-frow-q{align-items:center}
 .mg-frow-q .search{justify-content:flex-start;flex:1;min-width:0}
 .mg-frow-q .search input{max-width:300px;font-size:12.5px}
+.mg-frow-view{align-items:center}
+.mg-viewsw{display:flex;flex-wrap:wrap;gap:5px}
+.mg-viewsw .chip{font-size:12px;padding:2px 10px;letter-spacing:.06em}
 .mg-hint{font-size:11px;color:var(--ink3);white-space:nowrap;letter-spacing:.04em}
 .mg-nmwrap{display:flex;align-items:flex-start;gap:7px}
 .mg-nmtxt{flex:1;min-width:0}
@@ -678,6 +683,49 @@ tr[data-c^="lord"] .mg-face.none{color:var(--gold)}
 .mg-ab i.has-ic,.mg-dp i.has-ic{background-repeat:no-repeat;
   background-size:16px 16px;background-position:3px center;padding-left:22px}
 .mg-map.hide,tr.hide{display:none}
+/* 视图切换：默认网格＝每只单位一张卡片；列表＝上面的原三列表格。
+   DOM 始终是同一份 <tr data-...>，核对器靠它解析，勿拆第二套卡片 DOM。 */
+body.mg-view-grid table.mg-t{display:block;width:100%;border-collapse:separate}
+body.mg-view-grid table.mg-t thead{display:none}
+body.mg-view-grid table.mg-t tbody{display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:14px;align-items:stretch}
+body.mg-view-grid table.mg-t tr{display:flex;flex-direction:column;gap:8px;min-width:0;
+  padding:11px 12px 12px 14px;border:1px solid var(--line);
+  border-left:4px solid var(--mg-c,var(--line3));background:var(--wash-2);
+  box-shadow:0 1px 0 var(--wash-hi) inset,0 1px 3px rgba(70,45,16,.06);
+  transition:.18s;content-visibility:auto;contain-intrinsic-size:auto 190px}
+body.mg-view-grid table.mg-t tr:hover{background:var(--wash-3);transform:translateY(-2px);
+  box-shadow:0 10px 22px var(--tint-2)}
+body.mg-view-grid table.mg-t tr[data-c="lord_creep"],
+body.mg-view-grid table.mg-t tr[data-c="lord_enemy"]{--mg-c:var(--tag-boss)}
+body.mg-view-grid table.mg-t tr[data-c="creep"]{--mg-c:var(--green)}
+body.mg-view-grid table.mg-t tr[data-c="enemy"]{--mg-c:var(--blue)}
+/* 筛选隐藏：必须压过上面的 display:flex，否则网格模式筛不掉行 */
+body.mg-view-grid table.mg-t tr.hide{display:none!important}
+body.mg-view-grid table.mg-t td{display:block;width:auto;min-width:0;border:0;padding:0;
+  color:var(--ink1);background:transparent}
+body.mg-view-grid table.mg-t tr:hover td{background:transparent}
+body.mg-view-grid table.mg-t td.nm{min-width:0}
+body.mg-view-grid table.mg-t .mg-nmwrap{gap:10px}
+body.mg-view-grid table.mg-t .mg-face{flex:0 0 52px;width:52px;height:52px}
+body.mg-view-grid table.mg-t .mg-nmtxt > b{font-size:15.5px;line-height:1.35;
+  letter-spacing:.02em;color:var(--ink0)}
+body.mg-view-grid table.mg-t td.ab,
+body.mg-view-grid table.mg-t td.dp{width:auto;min-width:0;border-top:1px dotted var(--line2);
+  padding-top:7px}
+body.mg-view-grid table.mg-t td.ab::before,
+body.mg-view-grid table.mg-t td.dp::before{display:block;font-size:10px;letter-spacing:.14em;
+  color:var(--ink3);margin:0 0 4px;content:"技能"}
+body.mg-view-grid table.mg-t td.dp::before{content:"物品掉落"}
+@media (max-width:760px){
+  body.mg-view-grid table.mg-t tbody{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+  body.mg-view-grid table.mg-t tr{padding:9px 10px 10px 12px}
+  body.mg-view-grid table.mg-t .mg-face{flex-basis:44px;width:44px;height:44px}
+  body.mg-view-grid table.mg-t .mg-nmtxt > b{font-size:14px}
+}
+@media (max-width:620px){
+  body.mg-view-grid table.mg-t tbody{grid-template-columns:1fr}
+}
 .mg-foot{text-align:center;font-size:11.5px;color:var(--ink3);margin:28px 0 0;letter-spacing:.08em}
 /* 页首徽记，与其余三册统一（2026-11-11 补） */
 .crest{width:96px; height:96px; margin:0 auto 14px; opacity:.9; color:var(--gold)}
@@ -1057,7 +1105,7 @@ tr[data-c^="lord"] .mg-face.none{color:var(--gold)}
 (function(){var t=null;try{t=localStorage.getItem('durotar-theme')}catch(e){}
 if(t!=='light'&&t!=='dark'){t=(window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)?'light':'dark'}
 document.documentElement.setAttribute('data-theme',t)})();
-</script></head><body id="top"><style>
+</script></head><body id="top" class="mg-view-grid"><style>
 /* 图鉴加载中：盖住整屏，load 后淡出；令牌随日/夜主题（THEME_CSS 提供） */
 #codexLoading{position:fixed;inset:0;z-index:1000;display:flex;align-items:center;justify-content:center;
   background:radial-gradient(ellipse at 50% 38%,var(--panel) 0%,var(--bg) 80%);
@@ -1107,6 +1155,7 @@ else{window.addEventListener('load',ready,{once:true});setTimeout(hide,4000);}
 <div class="mg-frow" data-g="cat"><em>类别</em><div class="mg-chips"><button class="chip mg-fch on" data-v="" title="清空本行筛选，显示全部类别">不限 <small>415</small></button><button class="chip mg-fch" data-v="lord_creep" title="中立敌对 P24 占多数的首领单位行 + 对应剧情发放行">野怪首领 <small>68</small></button><button class="chip mg-fch" data-v="lord_enemy" title="剧情对立玩家阵营的首领单位行 + 对应剧情发放行">敌人首领 <small>26</small></button><button class="chip mg-fch" data-v="creep" title="owner 24 中立敌对、非首领">野怪 <small>212</small></button><button class="chip mg-fch" data-v="enemy" title="剧情对立阵营、非首领">敌人 <small>109</small></button></div></div>
 <div class="mg-frow" data-g="fam"><em>族系</em><div class="mg-chips"><button class="chip mg-fch fam on" data-v="" title="清空本行筛选，显示全部族系">不限 <small>415</small></button><button class="chip mg-fch fam" data-v="野猪人" title="族系：野猪人">野猪人 <small>28</small></button><button class="chip mg-fch fam" data-v="鹰身人" title="族系：鹰身人">鹰身人 <small>18</small></button><button class="chip mg-fch fam" data-v="狗头人" title="族系：狗头人">狗头人 <small>11</small></button><button class="chip mg-fch fam" data-v="蜘蛛蟹" title="族系：蜘蛛蟹">蜘蛛蟹 <small>11</small></button><button class="chip mg-fch fam" data-v="暴掠" title="族系：暴掠">暴掠 <small>9</small></button><button class="chip mg-fch fam" data-v="龙" title="族系：龙">龙 <small>5</small></button><button class="chip mg-fch fam" data-v="雷霆凤凰" title="族系：雷霆凤凰">雷霆凤凰 <small>3</small></button><button class="chip mg-fch fam" data-v="萨特" title="族系：萨特">萨特 <small>6</small></button><button class="chip mg-fch fam" data-v="狼" title="族系：狼">狼 <small>3</small></button><button class="chip mg-fch fam" data-v="亡魂" title="族系：亡魂">亡魂 <small>12</small></button><button class="chip mg-fch fam" data-v="骷髅" title="族系：骷髅">骷髅 <small>10</small></button><button class="chip mg-fch fam" data-v="多头蛇" title="族系：多头蛇">多头蛇 <small>7</small></button><button class="chip mg-fch fam" data-v="海巨人" title="族系：海巨人">海巨人 <small>7</small></button><button class="chip mg-fch fam" data-v="电蜥蜴" title="族系：电蜥蜴">电蜥蜴 <small>15</small></button><button class="chip mg-fch fam" data-v="半人马" title="族系：半人马">半人马 <small>29</small></button><button class="chip mg-fch fam" data-v="野枭兽" title="族系：野枭兽">野枭兽 <small>14</small></button><button class="chip mg-fch fam" data-v="元素" title="族系：元素">元素 <small>2</small></button><button class="chip mg-fch fam" data-v="纳迦" title="族系：纳迦">纳迦 <small>8</small></button><button class="chip mg-fch fam" data-v="土匪强盗" title="族系：土匪强盗">土匪强盗 <small>6</small></button><button class="chip mg-fch fam" data-v="人造魔像" title="族系：人造魔像">人造魔像 <small>4</small></button><button class="chip mg-fch fam" data-v="鱼人" title="族系：鱼人">鱼人 <small>28</small></button><button class="chip mg-fch fam" data-v="食人魔" title="族系：食人魔">食人魔 <small>12</small></button><button class="chip mg-fch fam" data-v="火蜥蜴" title="族系：火蜥蜴">火蜥蜴 <small>8</small></button><button class="chip mg-fch fam" data-v="野人" title="族系：野人">野人 <small>6</small></button><button class="chip mg-fch fam" data-v="蛛蝎" title="族系：蛛蝎">蛛蝎 <small>5</small></button><button class="chip mg-fch fam" data-v="丛林捕猎者" title="族系：丛林捕猎者">丛林捕猎者 <small>4</small></button><button class="chip mg-fch fam" data-v="天然魔像" title="族系：天然魔像">天然魔像 <small>4</small></button><button class="chip mg-fch fam" data-v="暗影魔女" title="族系：暗影魔女">暗影魔女 <small>2</small></button><button class="chip mg-fch fam" data-v="淤泥怪" title="族系：淤泥怪">淤泥怪 <small>4</small></button><button class="chip mg-fch fam" data-v="雪怪" title="族系：雪怪">雪怪 <small>4</small></button><button class="chip mg-fch fam" data-v="龟" title="族系：龟">龟 <small>15</small></button><button class="chip mg-fch fam" data-v="龙虾人" title="族系：龙虾人">龙虾人 <small>8</small></button><button class="chip mg-fch fam" data-v="地狱火" title="族系：地狱火">地狱火 <small>4</small></button><button class="chip mg-fch fam" data-v="恶魔军团" title="族系：恶魔军团">恶魔军团 <small>6</small></button><button class="chip mg-fch fam" data-v="虚空行者" title="族系：虚空行者">虚空行者 <small>2</small></button><button class="chip mg-fch fam" data-v="库尔提拉斯" title="族系：库尔提拉斯">库尔提拉斯 <small>94</small></button><button class="chip mg-fch fam" data-v="孤例" title="单种孤例，不构成族系">孤例 <small>1</small></button></div></div>
 <div class="mg-frow" data-g="map"><em>地图</em><div class="mg-chips"><button class="chip mg-fch on" data-v="" title="清空本行筛选，显示全部地图">不限 <small>415</small></button><button class="chip mg-fch map" data-v="orcx01" title="第一幕：征服大地 · 第一幕"><span class="mg-mapnm">第一幕：征服大地</span><small>65</small></button><button class="chip mg-fch map" data-v="orcx01_02" title="奥格瑞玛地道 · 第一幕"><span class="mg-mapnm">奥格瑞玛地道</span><small>5</small></button><button class="chip mg-fch map" data-v="orcx01_03" title="兽穴 · 第一幕"><span class="mg-mapnm">兽穴</span><small>16</small></button><button class="chip mg-fch map" data-v="orcx01_04" title="回音群岛 · 第一幕"><span class="mg-mapnm">回音群岛</span><small>38</small></button><button class="chip mg-fch map" data-v="orcx01_05" title="雷霆山 · 第一幕"><span class="mg-mapnm">雷霆山</span><small>7</small></button><button class="chip mg-fch map" data-v="orcx02" title="第二幕：旧日的仇恨 · 第二幕"><span class="mg-mapnm">第二幕：旧日的仇恨</span><small>40</small></button><button class="chip mg-fch map" data-v="orcx02_02" title="海滨基地 · 第二幕"><span class="mg-mapnm">海滨基地</span><small>27</small></button><button class="chip mg-fch map" data-v="orcx02_03" title="塞拉摩岛 · 第二幕"><span class="mg-mapnm">塞拉摩岛</span><small>27</small></button><button class="chip mg-fch map" data-v="orcx02_04" title="尘泥沼泽 · 第二幕"><span class="mg-mapnm">尘泥沼泽</span><small>54</small></button><button class="chip mg-fch map" data-v="orcx02_05" title="莫高雷 · 第二幕"><span class="mg-mapnm">莫高雷</span><small>14</small></button><button class="chip mg-fch map" data-v="orcx02_06" title="狂潮湾 · 第二幕"><span class="mg-mapnm">狂潮湾</span><small>22</small></button><button class="chip mg-fch map" data-v="orcx02_07" title="远古墓穴 · 第二幕"><span class="mg-mapnm">远古墓穴</span><small>12</small></button><button class="chip mg-fch map" data-v="orcx02_08" title="失落的巢穴 · 第二幕"><span class="mg-mapnm">失落的巢穴</span><small>14</small></button><button class="chip mg-fch map" data-v="orcx02_09" title="魔导神殿 · 第二幕"><span class="mg-mapnm">魔导神殿</span><small>34</small></button><button class="chip mg-fch map" data-v="orcx02_10" title="外域竞技场 · 第二幕"><span class="mg-mapnm">外域竞技场</span><small>9</small></button><button class="chip mg-fch map" data-v="orcx03a" title="第三幕：荣光 · 第三幕"><span class="mg-mapnm">第三幕：荣光</span><small>15</small></button><button class="chip mg-fch map" data-v="orcx03b" title="塞拉摩城 · 第三幕"><span class="mg-mapnm">塞拉摩城</span><small>16</small></button></div></div>
+<div class="mg-frow mg-frow-q mg-frow-view"><em>视图</em><div class="mg-viewsw"><button type="button" class="chip mg-vchip on" data-view="grid">网格</button><button type="button" class="chip mg-vchip" data-view="list">列表</button></div></div>
 <div class="mg-frow mg-frow-q"><em>搜索</em><div class="search"><input id="mgq" type="search" placeholder="搜单位 / 技能 / 物品 / 地图"></div><span class="count" id="mgcount">显示 415 条</span><span class="mg-hint">行内「或」· 行间「与」</span></div>
 </div>
 <nav class="rail" id="railNav" aria-label="页内位置"><div class="rail-track"></div><i class="rail-fill" id="railFill"></i><div class="rail-marks" id="railMarks"><a class="mark mk-act" href="#ufac" title="筛选 · 类别 / 族系 / 地图"><span class="mk-lb">筛选</span><i class="mk-dot"></i></a><a class="mark mk-act" href="#map_orcx01" title="第一幕 · 征服大地"><span class="mk-lb">第一幕</span><i class="mk-dot"></i></a><a class="mark" href="#map_orcx01_02" title="第一幕 · 奥格瑞玛地道"><span class="mk-lb">奥格瑞玛地道</span><i class="mk-dot"></i></a><a class="mark" href="#map_orcx01_03" title="第一幕 · 兽穴"><span class="mk-lb">兽穴</span><i class="mk-dot"></i></a><a class="mark" href="#map_orcx01_04" title="第一幕 · 回音群岛"><span class="mk-lb">回音群岛</span><i class="mk-dot"></i></a><a class="mark" href="#map_orcx01_05" title="第一幕 · 雷霆山"><span class="mk-lb">雷霆山</span><i class="mk-dot"></i></a><a class="mark mk-act" href="#map_orcx02" title="第二幕 · 旧日的仇恨"><span class="mk-lb">第二幕</span><i class="mk-dot"></i></a><a class="mark" href="#map_orcx02_02" title="第二幕 · 海滨基地"><span class="mk-lb">海滨基地</span><i class="mk-dot"></i></a><a class="mark" href="#map_orcx02_03" title="第二幕 · 塞拉摩岛"><span class="mk-lb">塞拉摩岛</span><i class="mk-dot"></i></a><a class="mark" href="#map_orcx02_04" title="第二幕 · 尘泥沼泽"><span class="mk-lb">尘泥沼泽</span><i class="mk-dot"></i></a><a class="mark" href="#map_orcx02_05" title="第二幕 · 莫高雷"><span class="mk-lb">莫高雷</span><i class="mk-dot"></i></a><a class="mark" href="#map_orcx02_06" title="第二幕 · 狂潮湾"><span class="mk-lb">狂潮湾</span><i class="mk-dot"></i></a><a class="mark" href="#map_orcx02_07" title="第二幕 · 远古墓穴"><span class="mk-lb">远古墓穴</span><i class="mk-dot"></i></a><a class="mark" href="#map_orcx02_08" title="第二幕 · 失落的巢穴"><span class="mk-lb">失落的巢穴</span><i class="mk-dot"></i></a><a class="mark" href="#map_orcx02_09" title="第二幕 · 魔导神殿"><span class="mk-lb">魔导神殿</span><i class="mk-dot"></i></a><a class="mark" href="#map_orcx02_10" title="第二幕 · 外域竞技场"><span class="mk-lb">外域竞技场</span><i class="mk-dot"></i></a><a class="mark mk-act" href="#map_orcx03a" title="第三幕 · 荣光"><span class="mk-lb">第三幕</span><i class="mk-dot"></i></a><a class="mark" href="#map_orcx03b" title="第三幕 · 塞拉摩城"><span class="mk-lb">塞拉摩城</span><i class="mk-dot"></i></a></div></nav>
@@ -1594,7 +1643,7 @@ else{window.addEventListener('load',ready,{once:true});setTimeout(hide,4000);}
 <tr data-k="enemy" data-c="enemy" data-p="preset" data-d="" data-f="库尔提拉斯" data-own="玩家 7 / 玩家 8 / 玩家 9" data-uid="hatw" data-s="奥术塔 hatw 塞拉摩城 塞拉摩城 反噬 afbt 暴露 ahta 魔法岗哨 adts 塞拉摩城 orcx03b 护甲 5（大型） · 攻击类型 穿刺 · 射程 900   库尔提拉斯 玩家 7 / 玩家 8 / 玩家 9   " data-map="orcx03b"><td class="nm"><div class="mg-nmwrap"><span class="mg-face ic212" title="奥术塔的图标" data-ic="BTNHumanArcaneTower.blp"></span><div class="mg-nmtxt"><b>奥术塔</b><span class="mg-tag enemy">敌人</span><span class="mg-tag fam" title="族系：库尔提拉斯">库尔提拉斯</span><span class="mg-tag bldg" title="这座建筑带武器，会主动攻击，按单位属性列出攻击力与 DPS">建筑 · 可攻击</span><br><span class="mg-lv" title="单位等级：英雄按摆放时设定的等级，其余按单位自身等级">1 级</span><span class="mg-attr" title="护甲 5（大型） · 攻击类型 穿刺 · 射程 900 · 视野 1600 · 武器类型 箭矢 ｜ 血量 = 1050">生命 <b>1050</b></span><span class="mg-attr" title="护甲 5（大型） · 攻击类型 穿刺 · 射程 900 · 视野 1600 · 武器类型 箭矢">护甲 <b>5</b></span><span class="mg-attr">护甲类型 大型</span><br><span class="mg-attr" title="(7 + 1×3 骰)/1 秒 = 9.00">攻击DPS <b>9.0</b></span><span class="mg-attr">攻击类型 穿刺</span><span class="mg-attr">射程 900</span><span class="mg-attr">移动方式 _</span></div></div></td><td class="ab"><span class="mg-ab"><i class="has-ic ic236" title="单位技能" data-a="Afbt">反噬</i><i class="has-ic ic213" title="单位技能" data-a="AHta">暴露</i><i class="has-ic ic111" title="单位技能" data-a="Adts">魔法岗哨</i></span></td><td class="dp"><span class="mg-none">—</span></td></tr>
 </tbody></table></div></section>
 <p class="mg-foot">◆ 杜隆塔尔的建立 · 图鉴：敌对单位 ◆</p>
-<footer class="foot"><div class="foot-src"><span>图鉴更新于 2026-12-19 13:07</span></div><div class="qq">[QQ群]杜隆塔尔的建立 <b>838476146</b></div><nav class="foot-nav"><a href="index.html">← 专题首页</a><a href="#top">↑ 回到顶部</a></nav></footer>
+<footer class="foot"><div class="foot-src"><span>图鉴更新于 2026-12-19 14:22</span></div><div class="qq">[QQ群]杜隆塔尔的建立 <b>838476146</b></div><nav class="foot-nav"><a href="index.html">← 专题首页</a><a href="#top">↑ 回到顶部</a></nav></footer>
 </div></div>
 <script>
 (function(){var d=document,b=d.getElementById('themeBtn');if(!b)return;
@@ -1652,6 +1701,18 @@ ic()})();
     });
   });
   q.addEventListener("input",apply);
+  var viewBtns=[].slice.call(document.querySelectorAll(".mg-vchip"));
+  function setView(v){
+    document.body.classList.toggle("mg-view-grid",v==="grid");
+    document.body.classList.toggle("mg-view-list",v==="list");
+    viewBtns.forEach(function(b){b.classList.toggle("on",b.dataset.view===v);});
+    if(window.__railLayout)window.__railLayout();
+  }
+  viewBtns.forEach(function(b){
+    b.addEventListener("click",function(){setView(b.dataset.view);});
+  });
+  /* 每次打开都回到网格，不记忆 */
+  setView("grid");
 })();
 </script>
 <script>
