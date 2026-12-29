@@ -659,7 +659,7 @@ else{window.addEventListener('load',ready,{once:true});setTimeout(hide,4000);}
  <div class="toolbar">
   <div class="fgroup"><em>档位</em><button class="chip on" data-tier="">全部</button><button class="chip" data-tier="普通" style="color:#6f6f68">普通 67</button><button class="chip" data-tier="精良" style="color:#41702f">精良 56</button><button class="chip" data-tier="稀有" style="color:#2f5794">稀有 59</button><button class="chip" data-tier="史诗" style="color:#6b3a8c">史诗 53</button><button class="chip" data-tier="传说" style="color:#a1550f">传说 35</button></div>
   <div class="fgroup"><em>槽位</em><button class="chip on" data-slot="">全部槽位</button><button class="chip" data-slot="头盔">头盔 26</button><button class="chip" data-slot="护甲">护甲 31</button><button class="chip" data-slot="手套">手套 24</button><button class="chip" data-slot="靴子">靴子 23</button><button class="chip" data-slot="戒指">戒指 28</button><button class="chip" data-slot="主手">主手 50</button><button class="chip" data-slot="副手">副手 49</button><button class="chip" data-slot="饰品">饰品 39</button></div>
-  <div class="fgroup"><em>来源</em><button class="chip on" data-kind="">全部来源</button><button class="chip" data-kind="boss">首领掉落 31</button><button class="chip" data-kind="quest">任务奖励 19</button><button class="chip" data-kind="shop">商店出售 106</button><button class="chip" data-kind="world">世界摆放 5</button><button class="chip" data-kind="secret">秘密摆放 13</button><button class="chip" data-kind="random">随机掉落 94</button><button class="chip" data-kind="none" title="没有任何固定获取凭据：首领 / 任务 / 商店 / 摆放 / 随机池都不命中">未定义项 2</button></div>
+  <div class="fgroup"><em>来源</em><button class="chip on" data-kind="">全部来源</button><button class="chip" data-kind="boss">首领掉落 29</button><button class="chip" data-kind="quest">任务奖励 19</button><button class="chip" data-kind="shop">商店出售 106</button><button class="chip" data-kind="world">世界摆放 5</button><button class="chip" data-kind="secret">秘密摆放 7</button><button class="chip" data-kind="random">随机掉落 102</button><button class="chip" data-kind="none" title="没有任何固定获取凭据：首领 / 任务 / 商店 / 摆放 / 随机池都不命中">未定义项 2</button></div>
   <div class="fgroup viewsw"><em>视图</em>
    <button class="chip vchip on" data-view="grid">网格</button>
    <button class="chip vchip" data-view="list">列表</button></div>
@@ -3063,17 +3063,17 @@ else{window.addEventListener('load',ready,{once:true});setTimeout(hide,4000);}
   <div class="srcs"><div class="sitem"><span class="skind">世界摆放</span><span class="sloc">第一幕 · 兽穴</span></div><div class="swho">场景中直接摆放</div></div>
   <p class="flavor" title="点击展开／收起">阿迦玛甘的獠牙仍在荆棘间低鸣，戴上它的人便与荒野同生共死。</p>
  </div></article><article class="card" data-tier="史诗" data-slot="头盔"
- data-iid="ebr1" data-prim="secret" data-kinds="secret"
- data-key="黑石链甲头盔ebr1并入黑石氏族以厚重甲胄和彪悍战力闻名，是入侵东部王国秘密摆放第二幕：旧日的仇恨第二幕半人马出没区的木箱（破坏后掉落） +7%暴击几率 +10%暴击倍率 +3点护甲"
+ data-iid="ebr1" data-prim="random" data-kinds="random"
+ data-key="黑石链甲头盔ebr1并入黑石氏族以厚重甲胄和彪悍战力闻名，是入侵东部王国随机掉落外域竞技场（7 级史诗随机掉落） +7%暴击几率 +10%暴击倍率 +3点护甲"
  style="--c:#6b3a8c">
  <div class="iconwrap"><img src="data:image/webp;base64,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" alt="" loading="lazy"></div>
  <div class="body">
   <div class="namewrap">
-   <h3 style="color:#6b3a8c" title="黑石链甲头盔">黑石链甲头盔<span class="pitag pitag-secret" title="主渠道：秘密摆放">秘密摆放</span></h3>
+   <h3 style="color:#6b3a8c" title="黑石链甲头盔">黑石链甲头盔<span class="pitag pitag-random" title="主渠道：随机掉落">随机掉落</span></h3>
    <p class="meta"><span>史诗头盔 · <b>8,400</b> 金 ·</span><span>强度 18.5</span></p>
   </div>
   <div class="affix"><div class="line">+7%暴击几率</div><div class="line">+10%暴击倍率</div><div class="line">+3点护甲</div></div>
-  <div class="srcs"><div class="sitem"><span class="skind">秘密摆放</span><span class="sloc">第二幕：旧日的仇恨</span></div><div class="swho">第二幕半人马出没区的木箱（破坏后掉落）</div></div>
+  <div class="srcs"><div class="sitem"><span class="skind">随机掉落</span><span class="sloc"></span></div><div class="swho">外域竞技场（7 级史诗随机掉落）</div></div>
   <p class="flavor" title="点击展开／收起">黑石氏族以厚重甲胄和彪悍战力闻名，是入侵东部王国最令人畏惧的兽人部族之一。</p>
  </div></article><article class="card" data-tier="史诗" data-slot="头盔"
  data-iid="eeh3" data-prim="shop" data-kinds="shop"
@@ -3089,17 +3089,17 @@ else{window.addEventListener('load',ready,{once:true});setTimeout(hide,4000);}
   <div class="srcs"><div class="sitem"><span class="skind">商店出售</span><span class="sloc">第一幕：征服大地</span></div><div class="swho">伐木机尊享版v800</div></div>
   <p class="flavor" title="点击展开／收起">一件大师级头部装备，深受艾泽拉斯最顶尖的工程师们推崇和青睐。</p>
  </div></article><article class="card" data-tier="史诗" data-slot="头盔"
- data-iid="ehdt" data-prim="secret" data-kinds="secret"
- data-key="钻石头冠ehdt并入这顶珍贵的强力附魔头冠，能为所有佩戴者赐下祝福。秘密摆放尘泥沼泽第二幕鹰身人巢穴旁的木箱（破坏后掉落） +6所有属性"
+ data-iid="ehdt" data-prim="random" data-kinds="random"
+ data-key="钻石头冠ehdt并入这顶珍贵的强力附魔头冠，能为所有佩戴者赐下祝福。随机掉落外域竞技场（7 级史诗随机掉落） +6所有属性"
  style="--c:#6b3a8c">
  <div class="iconwrap"><img src="data:image/webp;base64,UklGRvwEAABXRUJQVlA4IPAEAAAwFgCdASpIAEgAPp1InEqlpCKhqPbaOLATiUAZKHq6Chm8JJmu2VkIe0fqj8GZirCHTZtOJIQzXpQ+SAhlrNVbXaO08eP0SO64bbYx4EN/dNYxRJUC3SVVYtuFLrMWZPKt1cpuMMn8TDhyGC3P7hk6zopnd6iYtbEq5OWllG1KAmMKZf6E6DkLJ11hZQKYxlxTopPeJjq+kT/G0Oc7+Eyv58omNmFdM4MYP24YyVNzGAaMFJ2XATIP21AA9r/5ckHD2PUr3jINdAndgtBQO9WT0yhnrDxrdpi7FzdR/If9pJTnAx1dO4X3IwLmHoaj2+3IfZO1PLtsYlqBRSM4litm9su4o3asSTLCh6OBhlBxBot2LLApME8EQaEll4evAx+LjflUrG/8I7zTYgp1Up6TlltN/PxvYnsmGK/yh4hqQHaLA1sgcglGbKXn1cIs8J+q4xyNLBhEp0UOb2Se4TepUteNzBEkNQDAPcrODzPsMdFDnub0jhzO1L4s//C8P4Nq0hnjF8BW0JJWXUTsua4j2twQDy53w0DHRLA0btKNi3TpV2LjmQYSHpIwwLrJbMDF9haoBhWb62v+x2IIiuXDUFkUjWiEp6/0bK8TDIDcm9mB3UVN6rNSCn9cUVl81LMyDhQUOhhCA+qtDUoIf1ZuwiNA0iCe3YMFxyS+k6oResFuh98GBt/4OEnHDwCv40JnNHAHBGITNw2CJ4lNOHdQnW2cZ6wg/qPTzG4kyUXSETQKcgp3jf2uB86xk8tF9e/LUdGlbb73kHwHzdEYc8C1AnohaMm2CDDYLEoraBHPKVSgRiPBhRMjyD6qJJYGwCuzPO9Iu8rMurH3bpbEYEdxxBf+eLMB+MNVQFczUidherx0Z7qmzeSBWn2Uy74T43RupxoHZLwG4rx11v39g9w0oJJQN4mXNOY7Py/PdW5rSN4nF0HvOl71hLqIGk0TEt8pDmnzU20sibKiMt1I3T9f0GSKAtUFVKdqkwxPJNCgv/qQ1rtTACKh8ePrMEjnWXvWnvVJs6EkXtpe+TeL6uMQkR5ZCdjWT6WmDi09FNJi9CqOq8jwsHCDhT3z/xGNB2brU6IRwQn5Fz4I36L/H9sDQNW8CnQx+QxaQKL61dfn92BhOc7jEAShT2d7fVG4GX0ks8v3Pgo8+5lc8SzqeDBhRgrLhCp4MU1RU7x0R/r7ZBj9aslqn8XCjZUUZUsC09ni164NMHIz077KNEBOPkwJwVK+cpkSaq/veW2uuSd0JYXxrrbSeWHYUU6b906ns+uLbWmH/5gR82kqX0GEkEvgC5WWkxtTCjQkIe4yO31fzxGp/ET1RdLtviZEisAGnKrAsuQZvz1gyTVl5xpkoecM+u6vMsNdIvLLFB3IVXeW86KNk04OilTMbYdKtwDfZph+uZpohpdafe6yoiD/Dfd1yoGV7RvwDfXxxCSmYdEJ6uburQ/krDPhJ5CHZS9N7y5fQoZQCx4gbzZf1gqZUx8SStipMQ0kHrdu7lvJm/VSi9SvpAc1bf9xZt1Y2HmIJlCEJCe8AehdnUF9PpsPYr0Y5kjqTueU2jK8FB+yvhgseo82gSmyAePXdr9+6hWDaK6cmalPmJro9XqJkHcP77nbgY6rGC5aagN8BScPlmIydxbxG1gVtcVhW7oGjDs2gmRo0zX9r/Brb/uVKdAArzAA" alt="" loading="lazy"></div>
  <div class="body">
   <div class="namewrap">
-   <h3 style="color:#6b3a8c" title="钻石头冠">钻石头冠<span class="pitag pitag-secret" title="主渠道：秘密摆放">秘密摆放</span></h3>
+   <h3 style="color:#6b3a8c" title="钻石头冠">钻石头冠<span class="pitag pitag-random" title="主渠道：随机掉落">随机掉落</span></h3>
    <p class="meta"><span>史诗头盔 · <b>8,400</b> 金 ·</span><span>强度 18.0</span></p>
   </div>
   <div class="affix"><div class="line">+6所有属性</div></div>
-  <div class="srcs"><div class="sitem"><span class="skind">秘密摆放</span><span class="sloc">第二幕 · 尘泥沼泽</span></div><div class="swho">第二幕鹰身人巢穴旁的木箱（破坏后掉落）</div></div>
+  <div class="srcs"><div class="sitem"><span class="skind">随机掉落</span><span class="sloc"></span></div><div class="swho">外域竞技场（7 级史诗随机掉落）</div></div>
   <p class="flavor" title="点击展开／收起">这顶珍贵的强力附魔头冠，能为所有佩戴者赐下祝福。</p>
  </div></article><article class="card" data-tier="史诗" data-slot="头盔"
  data-iid="ehtv" data-prim="shop" data-kinds="shop"
@@ -3128,30 +3128,30 @@ else{window.addEventListener('load',ready,{once:true});setTimeout(hide,4000);}
   <div class="srcs"><div class="sitem"><span class="skind">任务奖励</span><span class="sloc">第二幕 · 尘泥沼泽</span></div><div class="swho">力量试炼 · 任务奖励（最后一只擂台怪）</div></div>
   <p class="flavor" title="点击展开／收起">盔檐压得很低，戴上就只能往前看。</p>
  </div></article><article class="card" data-tier="史诗" data-slot="护甲"
- data-iid="ebrp" data-prim="secret" data-kinds="secret"
- data-key="黑石钢板甲ebrp并入这件兽人护甲由黑石氏族锻造，能承受惊人伤害。秘密摆放莫高雷第二幕半人马营地旁的帐篷（破坏后掉落） +4点护甲 +12点力量"
+ data-iid="ebrp" data-prim="random" data-kinds="random"
+ data-key="黑石钢板甲ebrp并入这件兽人护甲由黑石氏族锻造，能承受惊人伤害。随机掉落外域竞技场（7 级史诗随机掉落） +4点护甲 +12点力量"
  style="--c:#6b3a8c">
  <div class="iconwrap"><img src="data:image/webp;base64,UklGRtoEAABXRUJQVlA4IM4EAACwFQCdASpIAEgAPp1Im0ulpCIhpnmbMLATiUAZCSXkN38DqSYFn9dM5Lv84xZdNY8v+egRNdJgjDwjdMAnBPuREsQb14zNw2FSuvrGYvis3ePkmBcxf5yUDnRhD6jQSJDfgo2pDlEC4XeU9h3mUe5PezGHhtw+9yPdENTTp5m/ByPaZWx4eEPExJHZHNKtU9Ps00yVJzIrpdyLLet065Rzuynrmj7gQjoTsWdSVrrpJxsVooU6AAD2v/jteQyx7D+amaPrjzRl24GNPsnemVWmtQZd5/zWVUHonULVO0bVOgpYuPaTKNGm7CZ5/dhCUYkItPuhECeSHcOu/2w3DQR9IUp2M2Dphn8rs/r9sLHKosvLjeH8EVQvJbfeVJIhLHg4MVhW9pnSy1NBmvnkwp2J4HoNUzSQn9nkyYbye79xkwcPyrHSiFkE+FVlYKPWzuWewiD30wAG6N/yvqWV9Tz/IHicZbRwXHGkW4AhS2IkSsxMlJ3bY7fntXP8eIxtq5Fh+WQ78B/yABnbJk0CIaUf4dAAqQqCwMWwk001HRFo0zqXtQ5PMJayu5rXpfWH7GZQ92/u6eAbGk2IHoNCF11qocKTqkBL7Cb9srSLWpLDC9n1JiTq1lrXFh4OXY16gKAPVKea6qH5Vk9+TyhZF71Ycts9DfVPDUumM0XGOkS+06nZBfLH66tP+WQLntdTxFPmQ2s8ufODgGW12NPdHfWx5Wh09Z5LKbijEvDkgntCa6vBr6NldDhmpylfcWgbyhOiqfdoeN1ckoaNdniIpedvK5dIw/GHYPx0AyK8ZTZ2SxFbZi64bn2xK4RbG07NsfpeclR4SkkFa3MO7ie5sfvATXXZNNxDkzQeKr8eXJ8P0suYGU66jdM4IYaQt2U2SNEzc21q8/Zu4osdZEnwrsl8kemLrmiBY7vRSOShhT4aQ6qSEoPprIdZ+nVTC1IZe/dQJzKLMPV+edSpdO5vO4NKix0GKPd/njSP8RToMauyQxsF1DqAqmtkAfyh5Zz1WlJi5zRfV7hNY9A6YwU1E1hs4pYkM1VtIq8tyNRe9EKwnj9Sk2tXOnyne8MU8e/pj2CuVOj9W/AnhcouSm1gmV3My3eMfKr8Z8+Bz7LNiLdHORk+f2zhI19zVNqYjB4mZQRBMxF7fBWifHxTmwqGeVNBmtWgyG3Aw6li3Kv0m9lL1ohrqiKsNWXJ4buNlmMWHkZrk0YOALgOi39j7Me3G/DpOkzJI7v8JDay5mve/lD0pDz2atZXjeGMa18YXeM6vRzXE+7+84QlZx4ZsGh5TSQq/GSlRkUmgEB7ssVC2Oey8rBX5OqOC0gY0UJWnp4nYeV20c/4qGBvh/+pYXlNGRXDOyaOFBPOjYPokJQkReZfDbMtOewSnkYTgxXahL2Z5Qb8eou8A0ZnU7S/g1iBwGeBmV7gvY9ayPVaPV2YCkImdExWZx/DdCqKbIuRFF+ifIbxrCB/jsYPR5fCPfVfURMY1OQNZzrl8NHK9ISVuN3XnfhcctFKOVD5JgvdGa2iI9+d8movwKlCv82mfE1ittGCkDo96ZONvjr02ePcz5N/0A7+H1Upbe8p3VePA+SqJdh74o6M6aoV9N8SoZphQ+1r2ebxdv2DCR0mKfAAAAA=" alt="" loading="lazy"></div>
  <div class="body">
   <div class="namewrap">
-   <h3 style="color:#6b3a8c" title="黑石钢板甲">黑石钢板甲<span class="pitag pitag-secret" title="主渠道：秘密摆放">秘密摆放</span></h3>
+   <h3 style="color:#6b3a8c" title="黑石钢板甲">黑石钢板甲<span class="pitag pitag-random" title="主渠道：随机掉落">随机掉落</span></h3>
    <p class="meta"><span>史诗护甲 · <b>11,750</b> 金 ·</span><span>强度 16.0</span></p>
   </div>
   <div class="affix"><div class="line">+4点护甲</div><div class="line">+12点力量</div></div>
-  <div class="srcs"><div class="sitem"><span class="skind">秘密摆放</span><span class="sloc">第二幕 · 莫高雷</span></div><div class="swho">第二幕半人马营地旁的帐篷（破坏后掉落）</div></div>
+  <div class="srcs"><div class="sitem"><span class="skind">随机掉落</span><span class="sloc"></span></div><div class="swho">外域竞技场（7 级史诗随机掉落）</div></div>
   <p class="flavor" title="点击展开／收起">这件兽人护甲由黑石氏族锻造，能承受惊人伤害。</p>
  </div></article><article class="card" data-tier="史诗" data-slot="护甲"
- data-iid="edac" data-prim="secret" data-kinds="secret"
- data-key="钻缀胸甲edac并入这件精工打造的护甲以秘银和钻石制成，能全方位强化秘密摆放尘泥沼泽第二幕鹰身人巢穴旁的木箱（破坏后掉落） +5所有属性"
+ data-iid="edac" data-prim="random" data-kinds="random"
+ data-key="钻缀胸甲edac并入这件精工打造的护甲以秘银和钻石制成，能全方位强化随机掉落外域竞技场（7 级史诗随机掉落） +5所有属性"
  style="--c:#6b3a8c">
  <div class="iconwrap"><img src="data:image/webp;base64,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" alt="" loading="lazy"></div>
  <div class="body">
   <div class="namewrap">
-   <h3 style="color:#6b3a8c" title="钻缀胸甲">钻缀胸甲<span class="pitag pitag-secret" title="主渠道：秘密摆放">秘密摆放</span></h3>
+   <h3 style="color:#6b3a8c" title="钻缀胸甲">钻缀胸甲<span class="pitag pitag-random" title="主渠道：随机掉落">随机掉落</span></h3>
    <p class="meta"><span>史诗护甲 · <b>11,000</b> 金 ·</span><span>强度 15.0</span></p>
   </div>
   <div class="affix"><div class="line">+5所有属性</div></div>
-  <div class="srcs"><div class="sitem"><span class="skind">秘密摆放</span><span class="sloc">第二幕 · 尘泥沼泽</span></div><div class="swho">第二幕鹰身人巢穴旁的木箱（破坏后掉落）</div></div>
+  <div class="srcs"><div class="sitem"><span class="skind">随机掉落</span><span class="sloc"></span></div><div class="swho">外域竞技场（7 级史诗随机掉落）</div></div>
   <p class="flavor" title="点击展开／收起">这件精工打造的护甲以秘银和钻石制成，能全方位强化冒险者的各项能力。</p>
  </div></article><article class="card" data-tier="史诗" data-slot="护甲"
  data-iid="esa1" data-prim="secret" data-kinds="secret"
@@ -3232,17 +3232,17 @@ else{window.addEventListener('load',ready,{once:true});setTimeout(hide,4000);}
   <div class="srcs"><div class="sitem"><span class="skind">首领掉落</span><span class="sloc">第二幕 · 魔导神殿</span></div><div class="swho">末日守卫</div></div>
   <p class="flavor" title="点击展开／收起">每握一次，就有一个倒霉蛋从这个世界上消失。</p>
  </div></article><article class="card" data-tier="史诗" data-slot="手套"
- data-iid="eguv" data-prim="boss" data-kinds="boss"
- data-key="鲜血护手eguv并入佩戴者心中会滋生永无止境的嗜血渴望。首领掉落莫高雷钢鬃毁灭者 +5%吸血 +4%闪避"
+ data-iid="eguv" data-prim="random" data-kinds="random"
+ data-key="鲜血护手eguv并入佩戴者心中会滋生永无止境的嗜血渴望。随机掉落外域竞技场（7 级史诗随机掉落） +5%吸血 +4%闪避"
  style="--c:#6b3a8c">
  <div class="iconwrap"><img src="data:image/webp;base64,UklGRrwEAABXRUJQVlA4ILAEAABQFwCdASpIAEgAPp1AmEilo6IhL1lbELATiWwAx2SmzDSfLZ3MQtcKzbO+YDzh/SXvOnoAdLr/maBY1RuF2Xx1cuDTbNRkpIOo9VYuCpDzoSWuUO7i5aYf5SVtJjG+0Ed/PrV/XirnhXNI0bFYRIUxI/S7NC7hRjVwtN5cl6l1fURAgStPL0vA8tbhFvoh4HjxDy/GxcAhmyXuW4/H7WkyVS7n5KxswQ6WJ6AbWigFKnQebGM6i00OGufh2rtEObx8NsAAzj+8DSD9aMK0PJ3XE3zyV9jZ9icWz69DiEv3glfojPZ+2T3M3HJ6OoqIAjo2lB6t6RPoU3gaTxgqUxH91TmstU0l62z1lhZC8Uf8PQNt5OxPFnuCbgaC27QIor/8wcgxKo6oxQcYi3nEJ7JntKAuLjhmpWROyYGKqoedYSlR8g7CdUIsj5kTETKjjMz6YRu0bwdrWcmjwfp7lJHHY7ilaAukaaNg9gVK7XV2LPe/YFSzkugh4UQSfe48xYhYgVA8RirbOO2nGwBeRYfc+Rl4ytuqnKyQWqGEUPBVqPX1LASaqq2V4+tjcOlSicpiTNgycv6e3EmgVkwE1yTkyN2P52P+Quv8fzY7prlj9GB7GDYHQD0VWRMREglaWd885BOh13Af4FP2Dfk8QH5yOIlHh85sj+WHWvM3wd6LqSlIX1DwiPUZ5Ot05PAtltidToy3LHYK9SezwFUZj8rntBTV/vPV1471CiQ1QEUWp3V/biJH4lvpquMv1Gx5goQY+fHw1hKdP3stuhA5eqeYQDt6N5aQBgPtqSKduqFKoqEG6NP89jScDvNNXkDWLs83/6C0xriUOhFFTdlcGTqjk7lXPA8WCoFa2lOMf33K2WIoIRE2V9OeFNBSMaTKxpYk6wL7rzqqRxKzYrO5aQ9BdTCipRbr+Hfe3d3dLIRo/1XCvfu00X3qdKlNcaUbNy8XDCr6ijp1mV3Pe0UrjcHD9feJtEL202Y7MoIWjUsa6MouUQzqIMZ8gcA/GBweRfjUxxs4aG4L5Tqkh7NdajMAv4f6cfDaC0ikX8tv+4X0k2DanxwGuQNhJXtlTdzZXwWk9ooG7Fo0bLguQFoJf2StdvfdnZWaHOG/X8NpwGtQjxnYuH9zyS3jD1/cA+2p8z05KPYRuNRdP5+ZGUj9jlVxIc2cxahuRGYehzO+RV1feWtlGch4mEP2CDgF8NAYQkf/v2NIrTa5Whnux+JlNvrWyNjqPGK6ugShCwRvQVCjVedv3cctHWDf+4/GOLmk4CYJ/Uu+lMfAVTeg7dUyxHIqnXL+SNqlURhUxULWReCIgjfViREHneMOK75WQWmk1lS/62ucgWCCCWFydK5/ZbEQrrOseUHNIdLK3Nz8JYQAKM+MfdnV4BBq8B3g2nyWaL1SU5lBdYmWRki/5GWVQf+AhcdCHjEBV0lXK8S5jgF5OeOKbeoK4+45gcuAfCKXWMAEPCj8Aqo7me+yjUf2IUMe0Akpx0xrGljOHzl5EE9aLVMD3yJYfncxD15GYfMNiT0W8dKQo4jNFUuMc70orVUA83YL2A5ylbdSNdHkmy6xsSk7tn+FJ1V8fK0gw74AAAA=" alt="" loading="lazy"></div>
  <div class="body">
   <div class="namewrap">
-   <h3 style="color:#6b3a8c" title="鲜血护手">鲜血护手<span class="pitag pitag-boss" title="主渠道：首领掉落">首领掉落</span></h3>
+   <h3 style="color:#6b3a8c" title="鲜血护手">鲜血护手<span class="pitag pitag-random" title="主渠道：随机掉落">随机掉落</span></h3>
    <p class="meta"><span>史诗手套 · <b>6,160</b> 金 ·</span><span>强度 16.5</span></p>
   </div>
   <div class="affix"><div class="line">+5%吸血</div><div class="line">+4%闪避</div></div>
-  <div class="srcs"><div class="sitem"><span class="skind">首领掉落</span><span class="sloc">第二幕 · 莫高雷</span></div><div class="swho">钢鬃毁灭者</div></div>
+  <div class="srcs"><div class="sitem"><span class="skind">随机掉落</span><span class="sloc"></span></div><div class="swho">外域竞技场（7 级史诗随机掉落）</div></div>
   <p class="flavor" title="点击展开／收起">佩戴者心中会滋生永无止境的嗜血渴望。</p>
  </div></article><article class="card" data-tier="史诗" data-slot="手套"
  data-iid="ehtf" data-prim="shop" data-kinds="shop"
@@ -3323,17 +3323,17 @@ else{window.addEventListener('load',ready,{once:true});setTimeout(hide,4000);}
   <div class="srcs"><div class="sitem"><span class="skind">首领掉落</span><span class="sloc">第二幕：旧日的仇恨</span></div><div class="swho">泽科斯·海卓蒙</div></div>
   <p class="flavor" title="点击展开／收起">这个古老沙漏中封存着时间之沙，能大幅提升法师的施法速度。</p>
  </div></article><article class="card" data-tier="史诗" data-slot="戒指"
- data-iid="erdr" data-prim="secret" data-kinds="secret"
- data-key="钻石戒指erdr并入华美珍贵的戒指，激励佩戴者铸就非凡功绩。秘密摆放第二幕：旧日的仇恨第二幕鹰身人出没区的木箱（破坏后掉落） +2所有属性 +5%技能速度"
+ data-iid="erdr" data-prim="random" data-kinds="random"
+ data-key="钻石戒指erdr并入华美珍贵的戒指，激励佩戴者铸就非凡功绩。随机掉落外域竞技场（7 级史诗随机掉落） +2所有属性 +5%技能速度"
  style="--c:#6b3a8c">
  <div class="iconwrap"><img src="data:image/webp;base64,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" alt="" loading="lazy"></div>
  <div class="body">
   <div class="namewrap">
-   <h3 style="color:#6b3a8c" title="钻石戒指">钻石戒指<span class="pitag pitag-secret" title="主渠道：秘密摆放">秘密摆放</span></h3>
+   <h3 style="color:#6b3a8c" title="钻石戒指">钻石戒指<span class="pitag pitag-random" title="主渠道：随机掉落">随机掉落</span></h3>
    <p class="meta"><span>史诗戒指 · <b>7,840</b> 金 ·</span><span>强度 11.0</span></p>
   </div>
   <div class="affix"><div class="line">+2所有属性</div><div class="line">+5%技能速度</div></div>
-  <div class="srcs"><div class="sitem"><span class="skind">秘密摆放</span><span class="sloc">第二幕：旧日的仇恨</span></div><div class="swho">第二幕鹰身人出没区的木箱（破坏后掉落）</div></div>
+  <div class="srcs"><div class="sitem"><span class="skind">随机掉落</span><span class="sloc"></span></div><div class="swho">外域竞技场（7 级史诗随机掉落）</div></div>
   <p class="flavor" title="点击展开／收起">华美珍贵的戒指，激励佩戴者铸就非凡功绩。</p>
  </div></article><article class="card" data-tier="史诗" data-slot="戒指"
  data-iid="ergw" data-prim="boss" data-kinds="boss"
@@ -3362,17 +3362,17 @@ else{window.addEventListener('load',ready,{once:true});setTimeout(hide,4000);}
   <div class="srcs"><div class="sitem"><span class="skind">秘密摆放</span><span class="sloc">第二幕 · 塞拉摩岛</span></div><div class="swho">塞拉摩岛的箱子（破坏后掉落）</div></div>
   <p class="flavor" title="点击展开／收起">这枚银戒散发神圣光芒，触手滚烫，以圣焰吞噬佩戴者的敌人。</p>
  </div></article><article class="card" data-tier="史诗" data-slot="戒指"
- data-iid="erad" data-prim="secret" data-kinds="secret"
- data-key="大德鲁伊之戒erad并入这枚强力戒指采用世界之树诺达希尔的枝桠打造，能加秘密摆放莫高雷莫高雷凯拉格附近的桶和板条箱（破坏后掉落） +1所有属性 +3点敏捷 +4%闪避"
+ data-iid="erad" data-prim="random" data-kinds="random"
+ data-key="大德鲁伊之戒erad并入这枚强力戒指采用世界之树诺达希尔的枝桠打造，能加随机掉落外域竞技场（7 级史诗随机掉落） +1所有属性 +3点敏捷 +4%闪避"
  style="--c:#6b3a8c">
  <div class="iconwrap"><img src="data:image/webp;base64,UklGRnAFAABXRUJQVlA4IGQFAABwFwCdASpIAEgAPp1CmEklo6IhLhuZILATiWwAvYy0kZbIBvf8cEnbe7kfee95zn4PPiG4cRs8rmZb+m/mo+XL6w9gxPSDo7nasWuSgKsPoLb/D2OaA80uv/OKIjnrKVCR9nmqDZZEyeszOjayCCfhvfCETr+JQZk6ZAwO9GCjK9UTh1FoSEkMMR+e8mExr1JzWRcj2IJo0IOXfVTOGzznypkm0umYuxV4+03HQ7DpHP+CrtEiV8+ikxocieuFjJrdlrwAAPa/+aLfaG6/EbPEaFZnkJCXC+KwQIE5l7mS8MvnstY9ZS/mlU89n0QLIpYhUsKg5XZbansIN1eyy6w5ZxkB8DZ0UUxFkrREmYfqi2V/HZagRJuxH/Tk6MuI98pz4pl/QsdxaGKw8iV2FBp8Pn3rl4UORp922SQNwbMNhIVh38ZeM1roCBEcn3HBFcErw5juiPbce4Hd/f+CB1Qy6Wd+wi9TOYMKtN52lchpQ25V8c//F0v3UHyIrPt5gDmPI8IfsFPDzokJYziBHYxirE9CzGHTOR0/XWq8OuIABjyP5x8rr3MOC+Wuoe+izxDramNb7we3EolG1hPez+0Ueu+oVnqk+7MO55V8hLmHsIYoWz5rgFZi181j1WkZtgY2JdXPvTzysxb5gSEGaNqpJdrI5/s1Fms18QsMy2vlwRjVHcQYQjcibQbPb6+cevi2uAD3eUtcH1Kl3UTTxh4K8CA3yNzn2E7utppl+E+McRQJpu8y60/dne+Sc74ju5gFnI6lifGiyMDJe8Rc8SGHtjED210Iw4wG5IHnOVrKlHxB3I4/Kb2XknGnbEQQJi7X+aW0zNvLfePNhxspvFvfpJb/bvY8A3Up8WT5t8Emw4xlF6EJv6ZDtJCOXrichklB56gXfsVaiQqHQKGr0QC16w1nLECneFidiHGZtMrLH0VaffGqjPHxycb1mUSk0/XghfDyqats86liKJc7FpUOEHELZQEzbagbxF8u06emGXJcho8t8zoJ+iLlSv1vGY7RD9FWvc95Ktge95+PZY+vUCZg4i70TMohxBfaF6dCJwj1OKxJ0X1kA0sXXS0xPJmUDgyQAIWrGzlc5Ta3eOhoDTiHtgRCDMfQsRc9CXr/D64zjjMCyGSpyk1pLG0RguhWim60Tu+Dt8Re0ZzA4ISN3FKCN6GhIWZbg3GDxP19IEPYojaJ0vIHbXDWHZyvv4HHCHM/8zvT/rQlEQ4Qi0NXCDAoJVtFQC0BptbcuW0MrbL3TJnNNv2fjjQ2RKGiOYMk9PdC8YYzEsRFLbW7tdHdhOTv7flgId53E9a8TSkl1WwGyuw91XddxlZrV8NQBADKpMVe38ZULV/Bu91l7rjxJcvg3tiWEalzdD/7wN81X56Sdhyec3r81f+jz6K2BU3YR3tMjHbJ4Sxjqg3tfKXeSHjp2SxBgPUow4lrrEy8aMK/y5MzfYXw6D42vpZtWcM/VjN7HTTyKASEnFp7FD/GooMesZFF7I/s4zbYAfBgPWOwJ01bIL3lAS5iZqRVOOiv3I93D5kSi6xHfcp8nD6pIGmJQENS1f6uo+KJKaWegbisNJaIHdDvaGpwLUy0ukJt1pKLA+muDqZbJ52fbBsxiEcQsNUDVXzb8HVb2KmbbMqbgUqiZJOJN/bd80cfCv+TOAbtPMIF5zn4rK54zb69xpGAUR1ZVH7ePyNS1g+io4Yi4NGI572fYLgScyoAlVAVj43D2gBkUX+C0FQUyfPGK95LMYUrUGlKtRauuiWCE7FmRYj6QVHJdQpsR+XgDtfjqraf0054QOTBL/qI7BtV6thrjeYxBPkL0VL3iFKgix6NgAA=" alt="" loading="lazy"></div>
  <div class="body">
   <div class="namewrap">
-   <h3 style="color:#6b3a8c" title="大德鲁伊之戒">大德鲁伊之戒<span class="pitag pitag-secret" title="主渠道：秘密摆放">秘密摆放</span></h3>
+   <h3 style="color:#6b3a8c" title="大德鲁伊之戒">大德鲁伊之戒<span class="pitag pitag-random" title="主渠道：随机掉落">随机掉落</span></h3>
    <p class="meta"><span>史诗戒指 · <b>7,625</b> 金 ·</span><span>强度 10.0</span></p>
   </div>
   <div class="affix"><div class="line">+1所有属性</div><div class="line">+3点敏捷</div><div class="line">+4%闪避</div></div>
-  <div class="srcs"><div class="sitem"><span class="skind">秘密摆放</span><span class="sloc">第二幕 · 莫高雷</span></div><div class="swho">莫高雷凯拉格附近的桶和板条箱（破坏后掉落）</div></div>
+  <div class="srcs"><div class="sitem"><span class="skind">随机掉落</span><span class="sloc"></span></div><div class="swho">外域竞技场（7 级史诗随机掉落）</div></div>
   <p class="flavor" title="点击展开／收起">这枚强力戒指采用世界之树诺达希尔的枝桠打造，能加深大德鲁伊与翡翠梦境的联结。</p>
  </div></article><article class="card" data-tier="史诗" data-slot="戒指"
  data-iid="ergs" data-prim="boss" data-kinds="boss"
@@ -3388,17 +3388,17 @@ else{window.addEventListener('load',ready,{once:true});setTimeout(hide,4000);}
   <div class="srcs"><div class="sitem"><span class="skind">首领掉落</span><span class="sloc">第二幕 · 外域竞技场</span></div><div class="swho">外域竞技场 · 累计第 5 胜</div></div>
   <p class="flavor" title="点击展开／收起">怠惰，便是不愿付出丝毫努力。信奉此道者，将所有时间都用来休憩和放松。</p>
  </div></article><article class="card" data-tier="史诗" data-slot="戒指"
- data-iid="esrc" data-prim="boss" data-kinds="boss"
- data-key="鲜血戒指esrc并入这枚戒指蕴藏着禁忌的血魔法，能从受害者身上窃取生首领掉落莫高雷钢鬃毁灭者 +4%技能吸血 +3%吸血"
+ data-iid="esrc" data-prim="random" data-kinds="random"
+ data-key="鲜血戒指esrc并入这枚戒指蕴藏着禁忌的血魔法，能从受害者身上窃取生随机掉落外域竞技场（7 级史诗随机掉落） +4%技能吸血 +3%吸血"
  style="--c:#6b3a8c">
  <div class="iconwrap"><img src="data:image/webp;base64,UklGRsAEAABXRUJQVlA4ILQEAADQFgCdASpIAEgAPp1Im0olpCIhqlgKWLATiWoAxFgl2bOb/A38fSjtzfMB523o3/0fp/9Upz8fsxf4aglNaau5985rWZuHGcgDm6fhyXPJVO0w+7K/YiTySUx0r5LW3VkVpVCnbjZ+5vhZFOby6NErX12mygYGPmYZiJpGn6HO8XexHDfUJIFtIoceKLK3K1VUmPI0W6kxE9PTJJPln/3NLxJPcUOeb0fUf0NTYcDNr50mQYW1NlC+FqC7dJuMAAD2v/lyQcPm3Ur30jCx/J2tdR0EGwQPgg4Q6sXmlOlRBVcnL8Qlwe+XPbWYdciJJVMsxMY2EoTFSQnU7cMOGIfvW+HHyVL3l+zyXqrDpA+oPSGhOkr7qmt2MRCBtqGh8/r1hxHAUiUIjjPHomOaoxsoVmj6N8lr+nVGYNXv+c5X2HnuqvU0BYFu/YmuU2CD+Mk/3k7j4NUAxjyrihVd5HL6fsUr+r7/wvD+DauLHkjQtDe5EGBH7VMRSZI32XztLopJ+Wtbi0gckH+MQXjgNR1npQbDUDcOMyBiULBi8QCZm71Ee2UIu/zk/ACn14YQE0QGhP8Nz4ZLQFUherZSYtYXHB6ytZWA7Epms2YxVTxUIX/QkBA/1AxbiZXugJy82QAkZHmPbCXPTZkd1vwe9FyGOxNY5aW5Gm5Kp+WSQCqMzkLnFwEFvJXbNvQwpxHHFfOqVuMeWMsI4uIL6xrHSUw4UKGjZZq3hwOMWVkxFSv43WMnXX3tGyxIKhe1sZjHkYfW5fXhYENJWGaYAQvHCGwxJRcaUuoJWO3+TscLno8LcClpOarvlWO0V54Z7alX8GhAVJPPme0Y2sSpnLGFJDKPWcT2kFcftBGOZ0vkNIx2OrAjTbUNTUzygSAuZEJQRGZr4jQ/tjCW/o95lo9VDSjCbRcE/g6AlJzUYi6fewEoCuZXOdZA/RNtyFSYA2HfHTiACcOt+zKAgjXmHo7mN25/T2lzXtJrmD9wIiPn1CqqGGYLz7BnI/huBW+uyduYqRQWqRl9Lle8gR7jiY1GGGEdF2Ldu2dC8qOuS8b90C4XJbeDQBrs2vJfF9uwqqhLxE2YhTisJh0CApEvW6JgLaay1kyW+T6jUMHkIdkcTsp+WphJACDGTPwHGqZYVTHB0H6NifVj7VGunCrQkO5Dyxu6b56YWxoBZRfk6Cx1De4XWshKacqk6jPK5tPZd3DpcuMyfZr1NDQAPrAEP4qO2fKRi8sFG9ezhyRzuN0ze7DNnZ2S0Ng5qb5VVmBDee0xPRP9nQh9UyDQOhqfTlLmNU62dS+OyH38HxkrLp4qWKzkd56l03Zo8jxgwMJtbU9Vzdk7JVkql4MrV8ArmbA7CoGPIugwG/liGL/Hni/UB6+PbOW7DEPNwHY6wG0pwfypZVstAJhqSN0f4lAvNIR67vnc0OMnxUYoINqMdxUZfkcTNuhDgiaBsmxxlPAI3PunQNbmr4ACIs1MzBrKRt+Dl5qbAuaojoqOAB6HLV7rUv8zntn/hDKXR/dOjyvZek6Nj5L4CxEuEV7yUdtGzTIZSep2RnW2Z7t43S+oeU4DYYv+8P/FivgmAfTWKTRE79B4CcOsnwAA" alt="" loading="lazy"></div>
  <div class="body">
   <div class="namewrap">
-   <h3 style="color:#6b3a8c" title="鲜血戒指">鲜血戒指<span class="pitag pitag-boss" title="主渠道：首领掉落">首领掉落</span></h3>
+   <h3 style="color:#6b3a8c" title="鲜血戒指">鲜血戒指<span class="pitag pitag-random" title="主渠道：随机掉落">随机掉落</span></h3>
    <p class="meta"><span>史诗戒指 · <b>7,000</b> 金 ·</span><span>强度 11.5</span></p>
   </div>
   <div class="affix"><div class="line">+4%技能吸血</div><div class="line">+3%吸血</div></div>
-  <div class="srcs"><div class="sitem"><span class="skind">首领掉落</span><span class="sloc">第二幕 · 莫高雷</span></div><div class="swho">钢鬃毁灭者</div></div>
+  <div class="srcs"><div class="sitem"><span class="skind">随机掉落</span><span class="sloc"></span></div><div class="swho">外域竞技场（7 级史诗随机掉落）</div></div>
   <p class="flavor" title="点击展开／收起">这枚戒指蕴藏着禁忌的血魔法，能从受害者身上窃取生命力，赋予佩戴者非自然的活力。</p>
  </div></article><article class="card" data-tier="史诗" data-slot="戒指"
  data-iid="ram3" data-prim="secret" data-kinds="secret"
@@ -3519,7 +3519,7 @@ else{window.addEventListener('load',ready,{once:true});setTimeout(hide,4000);}
   <p class="flavor" title="点击展开／收起">死亡之潮升涌而起！</p>
  </div></article><article class="card" data-tier="史诗" data-slot="主手"
  data-iid="srbd" data-prim="boss" data-kinds="boss"
- data-key="灼热之刃srbd自造恶魔的烈火淬进这把刀，入鞘也会把鞘烧出焦痕。首领掉落第一幕：征服大地斯考恩 +20点攻击力 攻击附加10点额外火焰伤害，并对周围敌方单位造成溅射伤害，并有20%的几率造成2倍伤害。"
+ data-key="灼热之刃srbd自造恶魔的烈火淬进这把刀，入鞘也会把鞘烧出焦痕。首领掉落第一幕：征服大地斯考恩 +9点攻击力 +2%暴击几率 +5%暴击倍率 攻击附加10点额外火焰伤害，并对周围敌方单位造成溅射伤害。"
  style="--c:#6b3a8c">
  <div class="iconwrap"><img src="data:image/webp;base64,UklGRgoFAABXRUJQVlA4IP4EAAAQFwCdASpIAEgAPp1EmEklpCIhLNmcQLATiWwAzQRpDNybbC3HwysJTbmeZ3oseaJ1DPPzeyXPvuZ33vKXuF+wweXciGiLGBqPkq+sOA8SX0RpHF0smb38nL3q1Bw690Nk2bCI3gA2wE6VYVXkIHWf8sYupNLazyXuMggWIstgSIe7oa0ZfWfgcQ+A1YKbWIX+bA4z+vy+eDcoTylKbwO5UWaoeGrFvasNht8g8x8hSnNkIbtBzB0gSpaC++rytgGAAM4/jkEtL4bzfJXiIVOHn3jgV9FYQvIbCerh0KGr6VCDuuXhcj3/TKAX3pIagknN0hvzfTLm/FqjhlBX5/dGNGLn1dM15eEwvUe+0Pu+p0WMogpdsuqjaVZVRfyxp+aFRXZgeKw5dBVI6igK6ieFgn/eefuk4CF0G9qI/x/f8XS/diVW++66FISU1xKcy4/A/saEAXFucJqEVX9Ky5Q7fJyYHpta3JmJxcO6owTSlD9PiXtcOyuuS4l2IRn62NHdlWwhATxEUOFmN80bascN//VAm8DQT/suo6ik3Pa73Jl01v+9v+gZMnqbsxHsM1fwoSe0PQRbBOEn2bK6fPwI4EJbqvoDrVdGMLupQNA6cdzRWTLC8vhN7vzqx+Wc7yVid7No93TnSvYyeeq4gTclb8fmYWLnETaffkmodIEjReHI0psQuzmOWXE1RGd8dqkPovoniPRPs4gKfsjfIzWJMOORW47YfASN34M4N4QU0Avek0eK4txxdPtENvYD0036iqjKBmAj5/48JAUwMrqUZ1rDOhQw4z0PUuyT2ZhOZLbLgYJYWl7uDkbcKcg41jJvGUSrcfgG5aI/JnTxgxbLJrV/bih9HwjKteF7/nkNxNs9HEvg/CXyaYuznr7VdLeNJcCCK6gwnLp79RjxtF8JG14SAd5L2gaPLRMY4+k+cYr46HSsxbdz2i0cwfyswKbONqE7rwODj1fTfoSZJcyO+tdVujh0gLQ77EHITrSPOwrdDM4+A2meLnfGRjySJeCw8VTCuoXtmolRx+csU1xfX6r40uBvPo4xPAt6CxrikD9nARjTmqoeG2fSlgxB1Hy88UCRRpzP7/0SQceNayr3C/aO/a3CkF5PKCcaRmVI7DbKTQfKKjRJIFfASqENDidMvdUbqxER8lxbGdvCDVpjlbj4QFoPY/uH4cSMm/nzZfOq2IXWuhv8VV+GB3V1pfCGTlNARaRWV346MKzpCpxO+X3FWfD5dqBaT+ZY/bQqoYnD2L7d5Ga9MJTwWl2hNcAEp21J9IVSG+UxQvgGpw432zca8EtyKkaNP6BAYqJ+xglpH1F4Bgma4V7rFaTjj0E97GwS+bdZgEXUx8EzOhjJEYFoCZ6nlQDQPIVAvzi1MsQhHyQ5ibmsBkDFnFqtru21fttbEpFkTYw3d38xndIDfJvMG3XZBdQzG9N/aLkZxn4BCsp0jiTsOUuJQJFJVTsabymGnzaPk3BLAt9Je2k2k8TRzfwia8NUZTk1+Z7TzVhVwuaxadyk/hhQ2EZ+e5vA5MRboKkkFoEzrIAkknImA8GqvaKU0csaIEBn5plr/bEW97Up1m6vy1QoziDbKWikNhEG657EkG2FSBryDjzBadXbvuU5cHWIgT7tmCGmHm0gDmwmNTuLNuL9mjF0DQbnmtcVryfva+RthOAf6oLUvI7sFoLiGwh2bQ11gAA=" alt="" loading="lazy"></div>
  <div class="body">
@@ -3527,7 +3527,7 @@ else{window.addEventListener('load',ready,{once:true});setTimeout(hide,4000);}
    <h3 style="color:#6b3a8c" title="灼热之刃">灼热之刃<span class="pitag pitag-boss" title="主渠道：首领掉落">首领掉落</span></h3>
    <p class="meta"><span>史诗主手武器 · <b>10,500</b> 金 ·</span><span>强度 15.0</span></p>
   </div>
-  <div class="affix"><div class="line">+20点攻击力</div><div class="mech">攻击附加10点额外火焰伤害，并对周围敌方单位造成溅射伤害，并有20%的几率造成2倍伤害。</div></div>
+  <div class="affix"><div class="line">+9点攻击力</div><div class="line">+2%暴击几率</div><div class="line">+5%暴击倍率</div><div class="mech">攻击附加10点额外火焰伤害，并对周围敌方单位造成溅射伤害。</div></div>
   <div class="srcs"><div class="sitem"><span class="skind">首领掉落</span><span class="sloc">第一幕：征服大地</span></div><div class="swho">斯考恩</div></div>
   <p class="flavor" title="点击展开／收起">恶魔的烈火淬进这把刀，入鞘也会把鞘烧出焦痕。</p>
  </div></article><article class="card" data-tier="史诗" data-slot="主手"
@@ -4183,7 +4183,7 @@ else{window.addEventListener('load',ready,{once:true});setTimeout(hide,4000);}
  </div></article></div>
 </section>
 <div class="seal">杜隆塔尔<br>兽王战役</div>
-<footer class="foot"><div class="foot-src"><span>图鉴更新于 2026-12-25 23:18</span></div><div class="qq">[QQ群]杜隆塔尔的建立 <b>838476146</b></div><nav class="foot-nav"><a href="index.html">← 专题首页</a><a href="#top">↑ 回到顶部</a></nav></footer><script>
+<footer class="foot"><div class="foot-src"><span>图鉴更新于 2026-12-29 08:32</span></div><div class="qq">[QQ群]杜隆塔尔的建立 <b>838476146</b></div><nav class="foot-nav"><a href="index.html">← 专题首页</a><a href="#top">↑ 回到顶部</a></nav></footer><script>
 const cards=[...document.querySelectorAll('.card')];
 /* 档位 / 槽位 / 来源：每行独立多选，行内 OR、行间 AND */
 const GROUPS=['tier','slot','kind'];
