@@ -255,7 +255,7 @@ document.documentElement.setAttribute('data-theme',t)})();
   <p>看 CASC 用 Ladislav Zezula 的 CASCView（免费）。看旧版 MPQ 用同一家的 MPQ Editor。</p>
   <ol>
     <li>从 <a href="https://www.zezula.net/en/casc/main.html" target="_blank" rel="noopener noreferrer">zezula.net 的 CASCView 页面</a>下载并运行，选菜单 <code>Storage → Open Storage</code>（打开存储）。</li>
-    <li>选中包含 <code>.build.info</code> 与 <code>Data\</code> 的 <code>Warcraft III\</code> 安装目录，等它认出 CASC 存储。</li>
+    <li>选中游戏根目录（含 <code>.build.info</code> 的 <code>Warcraft III\_retail_\</code>），等它认出 CASC 存储。</li>
     <li>展开左侧 <code>war3.w3mod</code> 等节点，右键 <code>Extract / Export</code>（导出）取走单个文件或整个目录。</li>
   </ol>
 
@@ -268,23 +268,23 @@ document.documentElement.setAttribute('data-theme',t)})();
   <div class="note"><b>两点先记住</b>　① 文件树里到处出现的 <code>.w3mod</code> 后缀只是虚拟层目录名，不是真实文件夹；② CASCView 只读，要改文件得先导出，再走文末的本地文件流程。</div>
 
   <h2 id="install">安装目录速览</h2>
-  <p>战网装出来的目录结构如下。游戏本体程序在 <code>_retail_\x86_64\</code>，CASC 存储 <code>Data\</code> 与它并列在安装根目录；工具和本地文件覆盖层则指向 <code>_retail_\</code>。</p>
+  <p>战网装出来的目录结构如下。只有 <code>_retail_\</code> 里才是游戏本体，工具和本地文件都指向它。</p>
   <div class="tbl-wrap">
   <table class="dirs">
     <thead><tr><th>路径</th><th>说明</th></tr></thead>
     <tbody>
     <tr><td><code>Warcraft III\</code></td><td>战网安装目录，正式版与 PTR 的游戏根并列于此</td></tr>
-    <tr><td class="sub"><code>.build.info</code></td><td>记录构建版本与 CASC 指纹，CASCView 靠它定位</td></tr>
-    <tr><td class="sub"><code>Data\</code></td><td>CASC 存储本体，全为二进制，不必手拆，交给工具</td></tr>
-    <tr><td class="sub2"><code>data\</code></td><td>分包文件 <code>*.bin</code>，游戏数据的主体</td></tr>
-    <tr><td class="sub2"><code>config\</code></td><td>存储配置</td></tr>
-    <tr><td class="sub2"><code>indices\</code></td><td>索引，记录文件名与分包位置的对应关系</td></tr>
-    <tr><td class="sub"><code>_retail_\</code></td><td>游戏根（PTR 为 <code>_ptr_\</code>），本地文件覆盖层与程序目录都在这里</td></tr>
-    <tr><td class="sub2"><code>ui\</code></td><td>本地文件覆盖层：汉化补丁放进去的 <code>worldedit*.txt</code> 等界面文本</td></tr>
+    <tr><td class="sub"><code>_retail_\</code></td><td>游戏根（PTR 为 <code>_ptr_\</code>），工具与本地文件都指向这里</td></tr>
+    <tr><td class="sub2"><code>.build.info</code></td><td>记录构建版本与 CASC 指纹，CASCView 靠它定位</td></tr>
+    <tr><td class="sub2"><code>Data\</code></td><td>CASC 存储本体，全为二进制，不必手拆，交给工具</td></tr>
+    <tr><td class="sub3"><code>data\</code></td><td>分包文件 <code>*.bin</code>，游戏数据的主体</td></tr>
+    <tr><td class="sub3"><code>config\</code></td><td>存储配置</td></tr>
+    <tr><td class="sub3"><code>indices\</code></td><td>索引，记录文件名与分包位置的对应关系</td></tr>
+    <tr><td class="sub3"><code>dbcache\</code></td><td>本地数据库缓存</td></tr>
     <tr><td class="sub2"><code>x86_64\</code></td><td>64 位客户端目录，游戏与编辑器主程序都在这里</td></tr>
     <tr><td class="sub3"><code>Warcraft III.exe</code></td><td>游戏主程序</td></tr>
     <tr><td class="sub3"><code>World Editor.exe</code></td><td>世界编辑器主程序，汉化补丁作用的对象</td></tr>
-    <tr><td class="sub"><code>Warcraft III Launcher.exe</code></td><td>启动器，负责拉起 <code>_retail_\x86_64\</code> 下的主程序</td></tr>
+    <tr><td class="sub2"><code>Warcraft III.exe</code></td><td>启动器，负责拉起 <code>x86_64\</code> 下的主程序</td></tr>
     </tbody>
   </table>
   </div>

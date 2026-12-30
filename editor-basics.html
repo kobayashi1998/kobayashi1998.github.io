@@ -64,7 +64,6 @@
   .ph-box.small{min-height:100px;padding:26px 20px}
   .ph-box.small .ph-txt{font-size:12.5px}
   li .ph-box{margin-top:10px}
-  img.shot-small{display:block;max-width:100%;height:auto;margin-top:10px;border:1px solid var(--border);border-radius:8px;box-sizing:border-box}
   ol.steps>li>figure{margin:12px 0 0}
   ol.steps>li>figure .ph-box{margin-top:0}
 
@@ -116,19 +115,22 @@ document.documentElement.setAttribute('data-theme',t)})();
 
   <p>先别急着动手。这一节先打开编辑器、认清界面上哪块区域管什么，再调好三处影响手感的设置，最后过一遍「模块」菜单里都有什么。</p>
 
-  <p>如果你已经安装了《魔兽争霸III》，打开暴雪战网客户端的《魔兽争霸III》游戏页面，点页面上方的「启动编辑器」即可，按钮位置如下图（左下角是「进入游戏」）。还没装游戏的话，先看<a href="how-to-buy.html">购买指引</a>。</p>
+  <p>如果你已经安装了《魔兽争霸III》，去暴雪战网客户端的《魔兽争霸III》游戏页面，点「开始游戏」右边的「编辑器」即可，按钮位置如下图。还没装游戏的话，先看<a href="how-to-buy.html">购买指引</a>。</p>
 
   <figure>
-    <img src="img/editor-basics/01-battlenet-editor-entry.jpg" alt="战网客户端《魔兽争霸III》游戏页面：页面上方的「启动编辑器」按钮用红框标出，右上角账号信息与好友列表已打码" loading="lazy">
-    <figcaption>战网客户端的编辑器入口（红框处为「启动编辑器」；账号昵称、头像与好友列表已打码）</figcaption>
+    <div class="ph-box">
+      <span class="ph-tag">截图 01</span>
+      <p class="ph-txt">战网客户端的《魔兽争霸III》游戏页面：「开始游戏」按钮右侧的「编辑器」下拉按钮，用红框标出需要点击的位置。</p>
+    </div>
+    <figcaption>战网客户端的编辑器入口</figcaption>
   </figure>
 
-  <p>打开之后，先认下这张图里的五块区域——后面的每一步操作，都得在这里面找位置。需要打开地形、单位、装饰物等面板时，点顶部「窗口 → 新面板」，或在「工具面板」顶部的下拉框里切换。</p>
+  <p>打开之后，先认下这张图里的五块区域——后面的每一步操作，都得在这里面找位置。</p>
 
   <figure>
     <div class="ph-box">
       <span class="ph-tag">截图 02</span>
-      <p class="ph-txt">编辑器默认界面：顶部为菜单栏与工具栏，左上角为小地图、左下为预览/信息区，右侧是可切换内容的「工具面板」，中间为视口。</p>
+      <p class="ph-txt">编辑器默认界面：顶部为菜单栏与工具栏，左侧依次是地形、单位、装饰物面板，中间为视口，右下角为小地图。</p>
     </div>
     <figcaption>编辑器默认界面</figcaption>
   </figure>
@@ -136,24 +138,30 @@ document.documentElement.setAttribute('data-theme',t)})();
   <ul class="plain">
     <li><strong>顶部菜单栏：</strong>新建、保存、各种设置，以及下面要讲的「模块」菜单，都从这里进。</li>
     <li><strong>菜单栏下方的工具栏：</strong>一排常用按钮，测试地图也在这里。</li>
-    <li><strong>左侧面板区：</strong>左上角是小地图，下方是所选对象的预览与信息；地形、单位、装饰物、区域、镜头等面板都收在「工具面板」里，用面板顶部的下拉框切换，或从「窗口 → 新面板」打开新面板。</li>
+    <li><strong>左侧面板区：</strong>地形、单位、装饰物、区域都在这块，用面板底部的一排标签互相切换。</li>
     <li><strong>中间的视口：</strong>地图本体，面积最大的一块，画地形、摆东西都在这里做。</li>
-    <li><strong>左上角小地图：</strong>点一下就能把镜头跳到地图上的任意位置（在小地图下方还能勾选「查看游戏小地图」）。</li>
+    <li><strong>右下角小地图：</strong>点一下就能把镜头跳到地图上的任意位置。</li>
   </ul>
 
   <p>下面三处会直接影响用起来顺不顺手：第一条是出问题时的应急处理，不一定碰得到；后两条建议现在就设好。</p>
 
   <ol class="steps">
     <li><strong>视图缩小后边缘发黑：</strong>那是镜头被「裁剪平面」切掉了。按住 Ctrl 的同时把鼠标滚轮向下滚，视野就会重新拉开。</li>
-    <li><strong>默认音量偏大：</strong>戴耳机的话，先去「文件 → 参数设置」打开「参数选择」对话框，切到顶部的「声音」选项卡把音量调低一点。
-      <img class="shot-small" src="img/editor-basics/03-settings-sound.jpg" alt="参数选择对话框的「声音」选项卡：音效音量、UI 效果音量、音乐音量三条滑杆与编辑器界面音效开关" loading="lazy">
+    <li><strong>默认音量偏大：</strong>戴耳机的话，先去「文件 → 参数设置」里的「声音」选项卡把音量调低一点。
+      <div class="ph-box small">
+        <span class="ph-tag">截图 03</span>
+        <p class="ph-txt">参数设置对话框：左侧选项卡列表中的「声音」页，右侧是音量滑杆与音效开关。</p>
+      </div>
     </li>
-    <li><strong>界面文字颜色不顺眼：</strong>同一个对话框里的「文本颜色」选项卡，能逐项调整界面元素的文字颜色（旁边的「视觉」选项卡则管天空显示、栅格颜色等视觉项）。看得吃力的时候，多半能在这里救回来。
-      <img class="shot-small" src="img/editor-basics/04-settings-colors.jpg" alt="参数选择对话框的「文本颜色」选项卡：一列可逐项改色的界面元素条目" loading="lazy">
+    <li><strong>界面配色不顺眼：</strong>同一个对话框里的「视觉与文本颜色」选项卡，能逐项调整界面的文字与背景颜色。看得吃力的时候，多半能在这里救回来。
+      <div class="ph-box small">
+        <span class="ph-tag">截图 04</span>
+        <p class="ph-txt">参数设置对话框的「视觉与文本颜色」选项卡：一组可逐项改色的界面元素条目，以及右下角的取色按钮。</p>
+      </div>
     </li>
   </ol>
 
-  <p class="fnote">这些随时都能改回来。对话框底部注明了「对选中设置所做的更改将在下次启动编辑器时生效」，改完重启一次编辑器即可。</p>
+  <p class="fnote">这些随时都能改回来，改完立刻生效，不用重启编辑器。</p>
 
   <p>界面之外，编辑器的主要工具都在顶部菜单栏的「模块」菜单里，常用的有四个，这篇教程会反复用到：</p>
 
@@ -165,8 +173,11 @@ document.documentElement.setAttribute('data-theme',t)})();
   </ul>
 
   <figure>
-    <img src="img/editor-basics/05-module-menu.jpg" alt="「模块」菜单展开后的下拉列表：地形编辑器、触发编辑器、声音编辑器、物体编辑器、战役编辑器、AI 编辑器、物体管理器、素材管理器、光照编辑器" loading="lazy">
-    <figcaption>「模块」菜单（菜单里还列有「战役编辑器」和「光照编辑器」，本教程用不到）</figcaption>
+    <div class="ph-box">
+      <span class="ph-tag">截图 05</span>
+      <p class="ph-txt">「模块」菜单展开后的下拉列表：地形编辑器、触发编辑器、声音编辑器、物体编辑器、AI 编辑器、物体管理器、素材管理器。</p>
+    </div>
+    <figcaption>「模块」菜单</figcaption>
   </figure>
 
   <p>另外三个功能这篇教程用不到，但你会在别人的教程和成品地图里经常碰到：</p>
@@ -184,26 +195,41 @@ document.documentElement.setAttribute('data-theme',t)})();
   <ol class="steps">
     <li><strong>创建新地图：</strong>「文件 → 创建新地图…」，弹出的对话框这次全部保持默认，直接点「确定」。
       <figure>
-        <img src="img/editor-basics/06-new-map-dialog.jpg" alt="「创建新地图」对话框：地图大小、可用区域、地形等设置项，右下角为「确定」按钮，全部保持默认值" loading="lazy">
-        <figcaption>「创建新地图」对话框（全部保持默认值）</figcaption>
+        <div class="ph-box">
+          <span class="ph-tag">截图 06</span>
+          <p class="ph-txt">新建地图对话框：「地图尺寸」「地形」「玩家数量」等设置项，右下角为「确定」按钮。</p>
+        </div>
+        <figcaption>新建地图对话框</figcaption>
       </figure>
     </li>
-    <li><strong>在地图中间挖一条沟渠：</strong>如果界面上没有面板，先点「窗口 → 新面板 → 地形」打开「工具面板」。悬崖会形成一道高低差，地面单位跨不过崖壁，正好拿来当两家的分界线。在「地形面板」的悬崖区块里点一下「降低一层」图标（「应用悬崖」会随之勾选），把下方「尺寸」调到 2 左右，然后在地图中间斜着拖一条线。
-      <img class="shot-small" src="img/editor-basics/07-terrain-cliff-block.jpg" alt="工具面板的悬崖区块：勾选「应用悬崖：降低一层」，下方是各类悬崖操作图标与悬崖类型" loading="lazy">
+    <li><strong>在地图中间挖一条沟渠：</strong>新建地图后默认就停在地形面板上。悬崖会形成一道高低差，地面单位跨不过崖壁，正好拿来当两家的分界线。在面板里开启「应用悬崖」、勾选「降低一层」，然后在地图正中间拖一条线。
+      <div class="ph-box small">
+        <span class="ph-tag">截图 07</span>
+        <p class="ph-txt">地形面板的悬崖区块：「应用悬崖」复选框、「降低一层」单选按钮，以及下方的悬崖类型下拉框。</p>
+      </div>
     </li>
-    <li><strong>放两个起始点：</strong>起始点决定每位玩家开局时城镇大厅的位置。在「工具面板」下拉框切到「单位面板」，玩家下拉框选「玩家 1（红色）」，到「建筑」分类最后一行选中蓝圈图标「开始点」，在左上角点一下；再把玩家切到「玩家 2（蓝色）」，在右下角放第二个，两边尽量对称。
-      <img class="shot-small" src="img/editor-basics/08-unit-palette-start-location.jpg" alt="单位面板：玩家下拉框选中「玩家 1（红色）」，列表选中「开始点」" loading="lazy">
+    <li><strong>放两个起始点：</strong>起始点决定每位玩家开局时城镇大厅的位置。切到「单位面板」，顶部玩家下拉框选 1 号，在左上角放一个「起始地点」；再把玩家切到 2 号，在右下角放第二个，两边尽量对称。
+      <div class="ph-box small">
+        <span class="ph-tag">截图 08</span>
+        <p class="ph-txt">单位面板：顶部玩家下拉框选「玩家 1」，下方单位分类里的「起始地点」，右侧是放置区域。</p>
+      </div>
     </li>
-    <li><strong>开启两个玩家位：</strong>「情节 → 玩家设置…」打开「玩家属性」对话框，把玩家 2 的「控制者」从「没有」改成「用户」（玩家 1 默认就是「用户」）。这一步漏掉，地图就只有一个人能玩。
-      <img class="shot-small" src="img/editor-basics/09-player-properties.jpg" alt="「玩家属性」对话框：玩家 1 与玩家 2 的控制者都设为「用户」，右侧可见种族、固定开始点、界面皮肤等选项" loading="lazy">
+    <li><strong>开启两个玩家位：</strong>「情节 → 玩家设置…」，把 1 号和 2 号玩家的「使用中」都勾上。这一步漏掉，地图就只有一个人能玩。
+      <div class="ph-box small">
+        <span class="ph-tag">截图 09</span>
+        <p class="ph-txt">玩家设置对话框：玩家 1 与玩家 2 的「使用中」栏位，以及右侧的种族、控制者等选项。</p>
+      </div>
     </li>
   </ol>
 
-  <p>地形和玩家位都齐了，先测一遍。点工具栏最右端的「测试地图」（快捷键 Ctrl+F9），游戏会用这张地图直接开一局。</p>
+  <p>地形和玩家位都齐了，先测一遍。点工具栏的「测试地图」，游戏会用这张地图直接开一局。</p>
 
   <figure>
-    <img src="img/editor-basics/10-toolbar-test-map.jpg" alt="工具栏特写：从新建、打开、保存一直到最右端的「测试地图」按钮，红框标出「测试地图」" loading="lazy">
-    <figcaption>工具栏上的「测试地图」按钮（红框，位于工具栏最右端）</figcaption>
+    <div class="ph-box">
+      <span class="ph-tag">截图 10</span>
+      <p class="ph-txt">工具栏上的「测试地图」按钮：位于工具栏左端，与新建、打开、保存同组，按下即启动游戏测试当前地图。</p>
+    </div>
+    <figcaption>工具栏上的「测试地图」按钮</figcaption>
   </figure>
 
   <div class="tip">
@@ -213,14 +239,18 @@ document.documentElement.setAttribute('data-theme',t)})();
   <p>进游戏后你手上只有一座城镇大厅和几个农夫，别的什么都没有——这不是游戏出了问题，而是地图上还没放资源。每张对战地图都要在起始点旁边配一座金矿和一片树林，补的就是这两样：</p>
 
   <ol class="steps">
-    <li><strong>种一圈树墙：</strong>把「工具面板」顶部的下拉框切到「装饰物面板」，在列表第一项选「夏天树墙」（[LTlt] 夏天树墙），沿着起始点摆一圈。树墙既是木材来源，也是基地的围栏，摆密一点，别留能让单位钻过去的缝。刷子大小和形状在面板底部调（「尺寸」与「形状」）。
-      <img class="shot-small" src="img/editor-basics/18-doodad-palette-summertree.jpg" alt="装饰物面板：资源为洛丹伦的夏天、树木/可破坏物，列表选中「夏天树墙」，下方有尺寸滑杆与形状按钮" loading="lazy">
+    <li><strong>种一圈树墙：</strong>切到「装饰物面板」，从列表里选「夏天树墙」，沿着起始点摆一圈。树墙既是木材来源，也是基地的围栏，摆密一点，别留能让单位钻过去的缝。刷子大小和形状可以在面板里调。
+      <div class="ph-box small">
+        <span class="ph-tag">截图 11</span>
+        <p class="ph-txt">面板底部的一排标签按钮：地形、单位、装饰物、区域、镜头等，其中「装饰物」处于点选状态。</p>
+      </div>
     </li>
-    <li><strong>放金矿：</strong>回到「单位面板」，把玩家下拉框切到「中立被动」，在「建筑」分类里选中第一项「金矿」，在每个起始点旁边放一座。农夫只能从金矿采黄金，没有它这局根本打不起来。
-      <img class="shot-small" src="img/editor-basics/19-unit-palette-goldmine.jpg" alt="单位面板：玩家下拉框选中「中立被动」，建筑分类第一项「金矿」被选中，列表上方显示「单位: [ngol] 金矿 - 等级 0」" loading="lazy">
-    </li>
-    <li><strong>选中金矿改数值：</strong>放置模式下直接点地图，选中的是刷子而不是已有单位。点工具栏左端的「选择刷子」（或按空格键，图标是虚线方框），再双击金矿，就能在属性面板里改黄金数量。
-      <img class="shot-small" src="img/editor-basics/12-toolbar-select-brush.jpg" alt="工具栏上的「选择刷子」按钮：红框标出的虚线方框图标，与地形编辑器、触发编辑器等模块按钮同排" loading="lazy">
+    <li><strong>放金矿：</strong>回到「单位面板」，分类选「中立被动」，在每个起始点旁边放一座金矿。农夫只能从金矿采黄金，没有它这局根本打不起来。</li>
+    <li><strong>选中金矿改数值：</strong>放置模式下直接点地图，选中的是刷子而不是已有单位。点工具栏的「选择刷子」（或按空格键），再双击金矿，就能在属性面板里改黄金数量。
+      <div class="ph-box small">
+        <span class="ph-tag">截图 12</span>
+        <p class="ph-txt">工具栏上的「选择刷子」按钮：与各类放置刷子同组，图标为一个箭头指针。</p>
+      </div>
 
       <div class="ph-box small">
         <span class="ph-tag">截图 13</span>
